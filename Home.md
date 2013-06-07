@@ -1,0 +1,1 @@
+Welcome to the sourcemod-freak-fortress-2 wiki!
