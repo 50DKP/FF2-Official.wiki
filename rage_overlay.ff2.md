@@ -27,4 +27,4 @@ Example
 	"plugin_name"	"rage_overlay"
 }
 ```
-This will cover Red team with `someboss\lol_blockstuff` for 6 seconds when the hale uses his rage. 
+This will cover all non-bosses with `someboss\lol_blockstuff` for 6 seconds when the boss uses its rage. 
