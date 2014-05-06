@@ -3,12 +3,15 @@
 ============================
 ```
 Argument 0 - Ability Slot
-	-1 - When Boss loses a life (if he has over 1)
+	-1 - When Boss lost life (if he has over 1)
 	0 - Rage
 	1 - Brave Jump
-	2 - Demopan's Chargin' Targe, projectiles etc
+	2 - Demopan's charge of targe, projectiles etc
 	3 - Weighdown
-	4...7 - Not used.
+	4 - Killed player (not used for sounds)
+	5 - Boss killed (not used for sounds)
+	6 - Boss backstabbed (not used for sounds)
+	7..9 - Not used.
 ```
 ======
 Rages
