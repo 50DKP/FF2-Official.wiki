@@ -13,15 +13,15 @@ These sub-plugins are:
 They are activated through the Freak Fortress 2 bosses' abilities which can be found in `addons/sourcemod/configs/freak_fortress_2`. 
 
 One of the example ability would be this: 
-
-	"ability1"
-	{
-		"name" "charge_bravejump" //executes the function from default_abilities.ff2
-		"arg0"	"1" //activation type
-		"arg1"	"1.5"
-		"arg2"	"5"
-		"plugin_name"	"default_abilities" //tells the ability to look into default_abilities.ff2
-	}
+```
+"ability1"
+{
+	"name" "charge_bravejump" //executes the function from default_abilities.ff2
+	"arg0"	"1" //activation type
+	"arg1"	"1.5"
+	"arg2"	"5"
+	"plugin_name"	"default_abilities" //tells the ability to look into default_abilities.ff2
+}
 
 You would have noticed that there are 5 different things listed here, `name`, `arg0`, `arg1`, `arg2` and `plugin_name`. 
 
