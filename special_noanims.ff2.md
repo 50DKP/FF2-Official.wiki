@@ -34,7 +34,7 @@
 Example
 ======
 
-There are some significant difference between these 2 examples, please take a close look at `arg5` and `arg7`. 
+There are some significant difference between these 2 examples, please take a close look at `arg5` and `arg7`.  `arg5` makes the boss "reload" his weapon before being able to shoot, while `arg7` allows the boss to use the weapon immediately.  Use `arg7` for clipless weapons (minigun, flamethrower, etc).
 ```
 "ability1"
 {
@@ -62,5 +62,5 @@ This gives the hale a 161 index pistol (big kill) with 6 ammunition and the `arg
 	"arg7" "50" //weapon clip should be used for this type of weapon
 	"plugin_name" "special_noanims"
 }
-
+```
 This gives the hale a 15 index minigun (Minigun) with 50 ammunition and the `arg3` attributes when rage is used. 
