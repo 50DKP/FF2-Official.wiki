@@ -2,7 +2,7 @@
 "rage_overlay"
 ============================
 
-* rage_overlay - Temporarily block players' screens with an overlay
+* `rage_overlay` - Temporarily block players' screens with an overlay
 	* 0. - slot of ability (def.0)
 		* -1. - When Boss lost life (if he has over 1)
 		* 0. - Rage
@@ -19,12 +19,12 @@
 ======
 Example
 ======
-
-	"ability1"
-	{
-		"name" "rage_overlay"
-		"arg1"	"someboss\lol_blockstuff"
-		"plugin_name"	"rage_overlay"
-	}
-
+```
+"ability1"
+{
+	"name" "rage_overlay"
+	"arg1"	"someboss\lol_blockstuff"
+	"plugin_name"	"rage_overlay"
+}
+```
 This will cover Red team with `someboss\lol_blockstuff` for 6 seconds when the hale uses his rage. 
