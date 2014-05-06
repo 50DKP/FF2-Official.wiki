@@ -17,14 +17,13 @@
 Rages
 ======
 * `rage_cloneattack` - Seeldier's attack of the clones
-	* 1. - clones looks like a boss (def 1)
-	* 2. - clones' attack mode (def 2)
+	* 1. - clones looks like a boss
+	* 2. - clones' attack mode
 		* 0. - nothing
-		* 1. - melee
-		* 2. - all weapons
+		* 1. - weapon as defined in args 6-10
 	* 3. - clones' model path (def "")
 	* 4. - clones' class number (def "")
-	* 5. - clones' ratio (def "0.0")
+	* 5. - clones' ratio (def 0.0)
 		* **Clones' ratio** works like this:
 			* 1.0 - 10 alive, 20 dead = 10 minions
 			* 0.5 - 10 alive, 20 dead = 5 minions
@@ -36,11 +35,11 @@ Rages
 			* 0.0 - 10 alive, 20 dead = 20 minions
 			* 0.0 - 2 alive, 28 dead = 28 minions
 	* 6. - clones' weapon classname (def "tf_weapon_bottle")
-	* 7. - clones' weapon index
-	* 8. - clones' weapon attributes
-	* 9. - clones' weapon ammo
-	* 10. - clones' weapon clip
-	* 11. - clones' health points
+	* 7. - clones' weapon index (def 191)
+	* 8. - clones' weapon attributes (def "68 ; -1")
+	* 9. - clones' weapon ammo (def 0)
+	* 10. - clones' weapon clip (def 0)
+	* 11. - clones' health points (def 0)
 * `rage_tradespam` - Demopan's Trade Spam, use rage_overlay for other bosses
 * `rage_cbs_bowrage` - CBS's bow rage
 * `rage_explosive_dance` - Seeman's Explosive Dance
