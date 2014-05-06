@@ -1,21 +1,22 @@
 ============================
 "ff2_1st_set_abilities"
 ============================
-	*Argument 0 - Ability Slot
-		-1 - When Boss lost life (if he has over 1)
-		0 - Rage
-		1 - Brave Jump
-		2 - Demopan's charge of targe, projectiles etc
-		3 - Weighdown
-		4 - Killed player (not used for sounds)
-		5 - Boss killed (not used for sounds)
-		6 - Boss backstabbed (not used for sounds)
-		7..9 - Not used.
-
+```
+*Argument 0 - Ability Slot
+	-1 - When Boss lost life (if he has over 1)
+	0 - Rage
+	1 - Brave Jump
+	2 - Demopan's charge of targe, projectiles etc
+	3 - Weighdown
+	4 - Killed player (not used for sounds)
+	5 - Boss killed (not used for sounds)
+	6 - Boss backstabbed (not used for sounds)
+	7..9 - Not used.
+```
 ======
 Rages
 ======
-* rage_cloneattack - Seeldier's attack of the clones
+* `rage_cloneattack` - Seeldier's attack of the clones
 	* 1. - clones looks like a boss (def 1)
 	* 2. - clones' attack mode (def 2)
 		* 0. - nothing
@@ -40,11 +41,11 @@ Rages
 		* 9. - clones' weapon ammo
 		* 10. - clones' weapon clip
 		* 11. - clones' health points
-* rage_tradespam - Demopan's Trade Spam, use rage_overlay for other bosses
-* rage_cbs_bowrage - CBS's bow rage
-* rage_explosive_dance - Seeman's Explosive Dance
+* `rage_tradespam` - Demopan's Trade Spam, use rage_overlay for other bosses
+* `rage_cbs_bowrage` - CBS's bow rage
+* `rage_explosive_dance` - Seeman's Explosive Dance
 	* 1. - sound (def "")
-* rage_matrix_attack - Ninja Spy's slo-mo attack
+* `rage_matrix_attack` - Ninja Spy's slo-mo attack
 	* 1. - sound
 	* 2. - model of rocket
 	
@@ -52,25 +53,25 @@ Rages
 Special Abilities
 ======
 
-* special_democharge - DemoCharge
-* special_dropprop - Killed players drops physics prop
+* `special_democharge` - DemoCharge
+* `special_dropprop` - Killed players drops physics prop
 	* 1. - model
 	* 2. - life duration
 	* 3. - remove player's ragdoll
-* special_cbs_multimelee - Brutal Sniper's multiple melee
+* `special_cbs_multimelee` - Brutal Sniper's multiple melee
 
 ======
 Example
 ======
-
-	"ability1"
-	{
-		"name" "rage_cloneattack"
-		"arg1"	"1"
-		"arg2"	"1"
-		"arg3" "models\player\wonka.mdl"
-		"arg4"	"5"
-		"plugin_name"	"ff2_1st_set_abilities"
-	}
-
+```
+"ability1"
+{
+	"name" "rage_cloneattack"
+	"arg1"	"1"
+	"arg2"	"1"
+	"arg3" "models\player\wonka.mdl"
+	"arg4"	"5"
+	"plugin_name"	"ff2_1st_set_abilities"
+}
+```
 This spawns a medic with melee weapon only and has the model `models\player\wonka.mdl`.
