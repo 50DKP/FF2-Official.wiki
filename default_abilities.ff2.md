@@ -48,14 +48,14 @@ Example of abilities being used in Freak Fortress 2 boss configurations:
 
 	"ability1"
 	{
-		"name" "rage_uber" //function
-		"arg0" "0" //Ability slot
-		"arg1"	"10.0" //duration of uber
-		"plugin_name"	"default_abilities" //sub plugin being called
+		"name"		"rage_uber"		//Ability name
+		"arg0"		"0"			//Ability slot
+		"arg1"		"10.0"			//Duration of uber
+		"plugin_name"	"default_abilities"	//Sub-plugin being called
 	}
 	"ability2"
 	{
-		"name" "charge_weightdown" //function
-		"arg0"	"3" //abilitiy slot
-		"plugin_name"	"default_abilities" //sub plugin being called
+		"name"		"charge_weightdown"	//Ability name
+		"arg0"		"3"			//Ability slot
+		"plugin_name"	"default_abilities"	//Sub-plugin being called
 	}
