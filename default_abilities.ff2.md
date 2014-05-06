@@ -1,13 +1,15 @@
 ============================
 "default_abilities"
 ============================
-	*Argument 0 - Ability Slot
-		-1 - When Boss loses a life (if he has over 1)
-		0 - Rage
-		1 - Brave Jump
-		2 - Demopan's Chargin' Targe, projectiles etc
-		3 - Weighdown
-		4...7 - Not used.
+```
+Argument 0 - Ability Slot
+	-1 - When Boss loses a life (if he has over 1)
+	0 - Rage
+	1 - Brave Jump
+	2 - Demopan's Chargin' Targe, projectiles etc
+	3 - Weighdown
+	4...7 - Not used.
+```
 ======
 Rages
 ======
@@ -45,17 +47,18 @@ Examples
 ======
 
 Example of abilities being used in Freak Fortress 2 boss configurations: 
-
-	"ability1"
-	{
-		"name"		"rage_uber"		//Ability name
-		"arg0"		"0"			//Ability slot
-		"arg1"		"10.0"			//Duration of uber
-		"plugin_name"	"default_abilities"	//Sub-plugin being called
-	}
-	"ability2"
-	{
-		"name"		"charge_weightdown"	//Ability name
-		"arg0"		"3"			//Ability slot
-		"plugin_name"	"default_abilities"	//Sub-plugin being called
-	}
+```
+"ability1"
+{
+	"name"		"rage_uber"		//Ability name
+	"arg0"		"0"			//Ability slot
+	"arg1"		"10.0"			//Duration of uber
+	"plugin_name"	"default_abilities"	//Sub-plugin being called
+}
+"ability2"
+{
+	"name"		"charge_weightdown"	//Ability name
+	"arg0"		"3"			//Ability slot
+	"plugin_name"	"default_abilities"	//Sub-plugin being called
+}
+```
