@@ -2,10 +2,10 @@
 "special_noanims"
 ============================
 
-* special_noanims - Disable animations of Boss' model
+* `special_noanims` - Disable animations of Boss' model
 	* 1. - Custom Model Rotates (def.0)
 	
-* rage_new_weapon - Boss gets a weapon. Like a CBS' bow rage, but you set a weapon
+* `rage_new_weapon` - Boss gets a weapon. Like a CBS' bow rage, but you set a weapon
 	* 0. - slot of ability (def.0)
 		* -1. - When Boss lost life (if he has over 1)
 		* 0. - Rage
@@ -35,32 +35,32 @@ Example
 ======
 
 There are some significant difference between these 2 examples, please take a close look at `arg5` and `arg7`. 
-
-	"ability1"
-	{
-		"name" "rage_new_weapon"
-		"arg1"	"tf_weapon_revolver"
-		"arg2"	"161"
-		"arg3"	"2 ; 9 ; 6 ; 0.5 ; 266 ; 99 ; 150 ; 1 ; 25 ; 0 ; 106 ; 0"
-		"arg4"	"0"
-		"arg5"	"6" //weapon ammo should be used for this type of weapon
-		"arg6"	"1"
-		"plugin_name"	"special_noanims"
-	}
-
+```
+"ability1"
+{
+	"name" "rage_new_weapon"
+	"arg1"	"tf_weapon_revolver"
+	"arg2"	"161"
+	"arg3"	"2 ; 9 ; 6 ; 0.5 ; 266 ; 99 ; 150 ; 1 ; 25 ; 0 ; 106 ; 0"
+	"arg4"	"0"
+	"arg5"	"6" //weapon ammo should be used for this type of weapon
+	"arg6"	"1"
+	"plugin_name"	"special_noanims"
+}
+```
 
 This gives the hale a 161 index pistol (big kill) with 6 ammunition and the `arg3` attributes when rage is used. 
-
-	"ability1"
-	{
-		"name" "rage_new_weapon"
-		"arg1" "tf_weapon_minigun"
-		"arg2" "15"
-		"arg3" "1 ; 0.75 ; 15 ; 1 ; 32 ; 1 ; 266 ; 99" //1 is damage penalty, 15 is no random crits, 149 is bleeding duration, 32 is slow enemy on hit, 266 is pentration
-		"arg4" "0"
-		"arg6" "1"
-		"arg7" "50" //weapon clip should be used for this type of weapon
-		"plugin_name" "special_noanims"
-	}
+```
+"ability1"
+{
+	"name" "rage_new_weapon"
+	"arg1" "tf_weapon_minigun"
+	"arg2" "15"
+	"arg3" "1 ; 0.75 ; 15 ; 1 ; 32 ; 1 ; 266 ; 99" //1 is damage penalty, 15 is no random crits, 149 is bleeding duration, 32 is slow enemy on hit, 266 is pentration
+	"arg4" "0"
+	"arg6" "1"
+	"arg7" "50" //weapon clip should be used for this type of weapon
+	"plugin_name" "special_noanims"
+}
 
 This gives the hale a 15 index minigun (Minigun) with 50 ammunition and the `arg3` attributes when rage is used. 
