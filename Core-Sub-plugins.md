@@ -10,6 +10,7 @@ These sub-plugins are:
 They are activated through the Freak Fortress 2 bosses' abilities which can be found in `addons/sourcemod/configs/freak_fortress_2`. 
 
 One of the example ability would be this: 
+
 	"ability1"
 	{
 		"name" "charge_bravejump"
