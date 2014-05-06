@@ -4,11 +4,11 @@ Core Sub Plugins
 Freak Fortress 2 comes with several core sub-plugins that can be found under `addons/sourcemod/plugins/freaks`. 
 
 These sub-plugins are: 
-* [default_abilities.ff2](https://github.com/50DKP/FF2-Official/wiki/default_abilities.ff2)
+* [[default_abilities.ff2]]
 * easter_abilities.ff2
-* [ff2_1st_set_abilities.ff2](https://github.com/50DKP/FF2-Official/wiki/ff2_1st_set_abilities.ff2)
-* [rage_overlay.ff2](https://github.com/50DKP/FF2-Official/wiki/rage_overlay.ff2)
-* [special_noanims.ff2](https://github.com/50DKP/FF2-Official/wiki/special_noanims.ff2)
+* [[ff2_1st_set_abilities.ff2]]
+* [[rage_overlay.ff2]]
+* [[special_noanims.ff2]]
 
 They are activated through the Freak Fortress 2 bosses' abilities which can be found in `addons/sourcemod/configs/freak_fortress_2`. 
 
