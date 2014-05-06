@@ -2,7 +2,7 @@
 "special_noanims"
 ============================
 
-* `special_noanims` - Disable animations of Boss' model
+* `special_noanims` - Disable animations of Boss's model
 	* 1. - Custom Model Rotates (def.0)
 	
 * `rage_new_weapon` - Boss gets a weapon. Like a CBS' bow rage, but you set a weapon
