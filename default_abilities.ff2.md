@@ -35,9 +35,9 @@ Charges (slot 2 or 3)
 * charge_weightdown - Weightdown
 
 ======
-Special Abilities
+Passive Abilities
 ======
-* special_dissolve - Vagineer's Dissolve
+* special_dissolve - Dissolves any player killed
 
 
 ======
