@@ -47,3 +47,9 @@ Optional plugins
 * [Taunt Crits](https://forums.alliedmods.net/showthread.php?t=137220)
 * [Thirdperson](https://forums.alliedmods.net/showthread.php?p=1694178)
 * [Ghost Mode](https://forums.alliedmods.net/showthread.php?p=1692661)
+
+Optional sub-plugins
+======
+
+* [Saxtoner Ability Pack](https://forums.alliedmods.net/showthread.php?t=196853)
+* [War3 Ability Pack](https://forums.alliedmods.net/showthread.php?t=196823)
