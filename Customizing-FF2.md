@@ -1,9 +1,7 @@
 Customizing FF2
 ============================
-
 Cvars
 ======
-
 * `ff2_announce "120"` - Amount of seconds to wait until FF2 info is displayed again.  0 to disable
 * `ff2_boss_rtd "0"` - Can the boss use rtd? 0 to disallow boss, 1 to allow boss (requires RTD)
 * `ff2_circuit_stun "2"` - Amount of seconds the Short Circuit stuns the boss for.  0 to disable
@@ -28,20 +26,17 @@ Cvars
 You can find all the cvars in the `tf/cfg/sourcemod/FreakFortress2.cfg`. 
 
 Enabled maps
-====== 
-
-Edit `addons\sourcemod\configs\freak_fortress_2\maps.cfg` to let Freak Fortress 2 know what gamemodes or maps it should be active on. 
+======
+Edit `addons/sourcemod/configs/freak_fortress_2/maps.cfg` to let Freak Fortress 2 know what gamemode(s) and/or map(s) it should be active on. 
 
 Force open all doors
 ======
+Some maps need to have all their doors opened, eg `koth_blahblahblah`
 
-Some maps need to have all their doors opened, eg koth_blahblahblah
-
-Edit `addons\sourcemod\configs\freak_fortress_2\doors.cfg` to set the gamemode or maps FF2 should force open the doors. 
+Edit `addons/sourcemod/configs/freak_fortress_2/doors.cfg` to set the gamemode(s) and/or map(s) FF2 should force open the doors. 
 
 Optional plugins
 ======
-
 * [Goomba Stomp](https://forums.alliedmods.net/showthread.php?p=1017585)
 * [Amplifier](https://forums.alliedmods.net/showthread.php?t=126846)
 * [Taunt Crits](https://forums.alliedmods.net/showthread.php?t=137220)
@@ -50,18 +45,15 @@ Optional plugins
 
 Optional sub-plugins
 ======
-
 * [Saxtoner Ability Pack](https://forums.alliedmods.net/showthread.php?t=196853)
 * [War3 Ability Pack](https://forums.alliedmods.net/showthread.php?t=196823)
 
 Making your own Freak
 ======
-
 * [[Freak Configuration]]
 * [Model Creation](https://developer.valvesoftware.com/wiki/Model_Creation_Overview)
 * [Polycount Forum](http://www.polycount.com/forum)
 
 Making your own sub-plugin
 ======
-
 * [[Sub-plugin]]
