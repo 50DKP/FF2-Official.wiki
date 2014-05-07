@@ -1,7 +1,7 @@
 Customizing FF2
 ============================
 
-Cvars
+CVARs
 ======
 
 * `ff2_announce "120"` - Amount of seconds to wait until FF2 info is displayed again.  0 to disable
@@ -54,10 +54,10 @@ Optional sub-plugins
 * [Saxtoner Ability Pack](https://forums.alliedmods.net/showthread.php?t=196853)
 * [War3 Ability Pack](https://forums.alliedmods.net/showthread.php?t=196823)
 
-Making your own boss
+Making your own Freak
 ======
 
-* [[Boss Configuration]]
+* [[Freak Configuration]]
 * [Model Creation](https://developer.valvesoftware.com/wiki/Model_Creation_Overview)
 * [Polycount Forum](http://www.polycount.com/forum)
 
