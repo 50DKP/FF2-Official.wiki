@@ -47,7 +47,7 @@ However, the weapon will only show up if the hale player has the weapon.
 
 Eg: 
 * Hale player has the item big kill = big kill is not visible
-* Hale player has the item big kill AND FF2 forces big kill not to show = big kill is no* visible
+* Hale player has the item big kill AND FF2 forces big kill not to show = big kill is not visible
 * Hale player has the item big kill AND FF2 forces big kill to show = **big kill is visible**
 * Hale player does not has the item big kill AND FF2 forces big kill to show = big kill is not visible
 * Hale player does not has the item big kill && FF2 forces big kill not to show = big kill is not visible
@@ -70,6 +70,53 @@ Optional variables:
 	"index"				"197" 
 	"show"				"1"
 	"attributes"			""
+}
+```
+This will give the hale a wrench with +200% damage bonus and +2 capture points.
+
+
+Boss Abilities
+======
+
+By default, Freak Fortress 2 allows up to a maximum of 16 abilities, so go wild and make your boss as overpowered as possible. 
+
+Abilities are activated through sub-plugins. FF2 has several [[core sub-plugins]] that is included in the default download. 
+
+```
+"ability1"
+{
+	"name" "rage_uber"
+	"arg1"	"10.0"
+	"plugin_name"	"default_abilities"
+}
+```
+This will give hale invulnerability when he uses his rage. 
+```
+"ability1"
+{
+	"name" "rage_uber"
+	"arg0" "-1"
+	"arg1"	"10.0"
+	"plugin_name"	"default_abilities"
+}
+```
+This will give hale invulnerability when he loses one life. 
+
+More information for the default abilities sub-plugin can be found in [[default_abilities.ff2]]. 
+
+Sounds for abilities
+
+```
+"sound_ability"												//
+{
+	"1"	"saxton_hale\lolwut_2.wav"							//
+	"slot1"	"1"
+	"2"	"saxton_hale\vagineer_responce_rage_1.wav"
+	"3"	"saxton_hale\vagineer_responce_rage_2.wav"
+	"4"	"saxton_hale\vagineer_responce_jump_1.wav"
+	"slot4"	"1"
+	"5"	"saxton_hale\vagineer_responce_jump_2.wav"
+	"slot5"	"1"
 }
 ```
 
