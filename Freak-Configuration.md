@@ -126,7 +126,7 @@ Sounds are all optional, here are the keys for the sounds:
 * `sound_ability` - The list of sounds played when abilities are being played. 
 * `catch_phrase` - The voice lines of the hale. 
 * `sound_bgm` - The background music/theme for the hale. 
-* `sound_precache` - The list of sounds that needs to be precached. BGM should be precached. 
+* `sound_precache` - The list of sounds that needs to be precached. 
 
 
 ### Sounds for abilities
