@@ -1,4 +1,4 @@
-Boss Configuration
+Freak Configuration
 ============================
 
 There are several variables to consider when making a custom boss for Freak Fortress 2. 
