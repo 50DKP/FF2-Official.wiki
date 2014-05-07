@@ -58,3 +58,10 @@ Making your own boss
 ======
 
 * [[Boss Configuration]]
+* [Model Creation](https://developer.valvesoftware.com/wiki/Model_Creation_Overview)
+* [Polycount Forum](http://www.polycount.com/forum)
+
+Making your own sub-plugin
+======
+
+* [[Sub-plugin]]
