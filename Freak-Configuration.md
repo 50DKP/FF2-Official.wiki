@@ -41,17 +41,14 @@ The Freak Fortress 2 boss needs weapons or else it will be a civilian (and usele
 
 The list of items indexes and attributes can be found under `\tf\scripts\items\items_game.txt`. 
 
-Weapon with index<=3 or 734 is **visible** while weapon indexes over 30 are not. 
+Weapons with index<=3 or 734 are **visible** while weapon indexes over 30 are not. 
 It is also possible to force the weapon to show. 
 However, the weapon will only show up if the hale player has the weapon. 
 
 Eg: 
-* Hale player has the item big kill = big kill is not visible
-* Hale player has the item big kill AND FF2 forces big kill not to show = big kill is not visible
-* Hale player has the item big kill AND FF2 forces big kill to show = **big kill is visible**
-* Hale player does not has the item big kill AND FF2 forces big kill to show = big kill is not visible
-* Hale player does not has the item big kill AND FF2 forces big kill not to show = big kill is not visible
-
+* Hale player has the Big Kill = Big Kill is not visible
+* Hale player has the Big Kill AND FF2 forces Big Kill not to show = Big Kill is not visible
+* Hale player has the Big Kill AND FF2 forces Big Kill to show = **Big Kill is visible**
 
 Mandatory variables: 
 * `name`
@@ -78,7 +75,7 @@ This will give the hale a wrench with +200% damage bonus and +2 capture points.
 Boss Abilities
 ======
 
-By default, Freak Fortress 2 allows up to a maximum of 16 abilities, so go wild and make your boss as overpowered as possible. 
+By default, Team Fortress 2 allows up to a maximum of 16 abilities, so go wild and make your boss as overpowered as possible. 
 
 Abilities are activated through sub-plugins. FF2 has several [[core sub-plugins]] that is included in the default download. 
 
