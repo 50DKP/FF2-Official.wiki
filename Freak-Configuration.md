@@ -77,7 +77,7 @@ Boss Abilities
 
 By default, Team Fortress 2 allows up to a maximum of 16 abilities, so go wild and make your boss as overpowered as possible. 
 
-Abilities are activated through sub-plugins. FF2 has several [[core sub-plugins]] that is included in the default download. 
+Abilities are activated through sub-plugins. FF2 has several [[core sub-plugins]] that are included in the default download. 
 
 ```
 "ability1"
