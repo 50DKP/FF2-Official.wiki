@@ -20,7 +20,7 @@ The mandatory/essential variables are:
 * `description_en`
 
 The optional variables are: 
-* `health_formula` (def. )
+* `health_formula` (def. ((460+n)*n)^1.075)
 	* `n` means the number of players in RED team
 	* `+` means "addition"
 	* `-` means "subtraction"
