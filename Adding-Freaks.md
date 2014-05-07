@@ -37,7 +37,7 @@ If I want to add Candy Man freak to my server, I have to find out the name of th
 
 So I just need to add the `candyman` into the list as well as the incremental integer(11). 
 
-Here's how the new file looks like: 
+Here's what the new file looks like: 
 ```
 "Freak Fortress 2"
 {
@@ -54,18 +54,10 @@ Here's how the new file looks like:
 	"10"	"easterbunny"
 	"11"	"candyman"
 }
-
-//Uncomment if you want to choose between FF2 and VSH bosses on mapchange
-//"Vs Saxton Hale Mode"
-//{
-//	"1"	"saxtonhale"
-//	"2" "vagineer_hale"
-//	"3" "hhh_hale"
-//	"4" "brutal_sniper_hale"
-//	"chances" "1 ; 10 ; 2 ; 2 ; 3 ; 2 ; 4 ; 1"
-//}
+//...other stuff
 ```
+**IMPORTANT**: The numbers MUST be in order, or FF2 will stop reading the file.  For example, if you forget the number 12, all bosses from 13 on will not be activated.
 
-Now, I just have to wait for the map to change or I can force a level change for this to take effect. 
+Now, just have to wait for a map change.
 
-Enjoy your new freak. 
+**Note**: This only activates the boss, make sure you have the necessary models, materials, and sounds (if any) that comes with the boss.
