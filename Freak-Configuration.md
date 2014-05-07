@@ -37,11 +37,11 @@ The optional variables are:
 Boss Items
 ======
 
-The Freak Fortress 2 boss needs weapons else, it will be a civilian hale. 
+The Freak Fortress 2 boss needs weapons or else it will be a civilian (and useless) hale. 
 
 The list of items indexes and attributes can be found under `\tf\scripts\items\items_game.txt`. 
 
-Weapon with index<=3 or 734 is **visible** while weapon indexes over 30 is not. 
+Weapon with index<=3 or 734 is **visible** while weapon indexes over 30 are not. 
 It is also possible to force the weapon to show. 
 However, the weapon will only show up if the hale player has the weapon. 
 
@@ -50,7 +50,7 @@ Eg:
 * Hale player has the item big kill AND FF2 forces big kill not to show = big kill is not visible
 * Hale player has the item big kill AND FF2 forces big kill to show = **big kill is visible**
 * Hale player does not has the item big kill AND FF2 forces big kill to show = big kill is not visible
-* Hale player does not has the item big kill && FF2 forces big kill not to show = big kill is not visible
+* Hale player does not has the item big kill AND FF2 forces big kill not to show = big kill is not visible
 
 
 Mandatory variables: 
