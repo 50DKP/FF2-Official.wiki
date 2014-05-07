@@ -53,3 +53,8 @@ Optional sub-plugins
 
 * [Saxtoner Ability Pack](https://forums.alliedmods.net/showthread.php?t=196853)
 * [War3 Ability Pack](https://forums.alliedmods.net/showthread.php?t=196823)
+
+Making your own boss
+======
+
+* [[Boss Configuration]]
