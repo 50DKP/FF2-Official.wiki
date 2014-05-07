@@ -4,4 +4,4 @@
 	* [[rage_overlay.ff2]]
 	* [[special_noanims.ff2]]
 * [[Customizing FF2]]
-	* [[Boss Configuration]]
+	* [[Freak Configuration]]
