@@ -1,16 +1,80 @@
-Example boss configuration
+Boss Configuration
 ============================
 
-Class keys: 
-* 1. Scout
-* 2. Sniper
-* 3. Soldier
-* 4. DemoMan
-* 5. Medic
-* 6. Heavy
-* 7. Pyro
-* 8. Spy
-* 9. Engineer
+There are several variables to consider when making a custom boss for Freak Fortress 2. 
+
+The mandatory/essential variables are: 
+* `name`
+* `class`
+	* 1. Scout
+	* 2. Sniper
+	* 3. Soldier
+	* 4. Demoman
+	* 5. Medic
+	* 6. Heavy
+	* 7. Pyro
+	* 8. Spy
+	* 9. Engineer
+* `model`
+* `ragedist`
+* `description_en`
+
+The optional variables are: 
+* `health_formula` (def. )
+	* `n` means the number of players in RED team
+	* `+` means "addition"
+	* `-` means "subtraction"
+	* `*` means "multiply by"
+	* `/` means "divide by"
+	* `^` means "to the power of"
+* `lives` (def. "1")
+* `maxspeed` (def. "340")
+* `sound_block_vo` (def. "0") - Blocks class's normal lines 
+* `companion` (def. "") - You can have more than 2 bosses but Freak Fortress 2 only supports 2 bosses. 
+* `ragedamage` (def. "1900")
+* `blocked` (def. "0")
+
+Boss Items
+======
+
+The Freak Fortress 2 boss needs weapons else, it will be a civilian hale. 
+
+The list of items indexes and attributes can be found under `\tf\scripts\items\items_game.txt`. 
+
+Weapon with index<=3 or 734 is **visible** while weapon indexes over 30 is not. 
+It is also possible to force the weapon to show. 
+However, the weapon will only show up if the hale player has the weapon. 
+
+Eg: 
+* Hale player has the item big kill = big kill is not visible
+* Hale player has the item big kill AND FF2 forces big kill not to show = big kill is no* visible
+* Hale player has the item big kill AND FF2 forces big kill to show = **big kill is visible**
+* Hale player does not has the item big kill AND FF2 forces big kill to show = big kill is not visible
+* Hale player does not has the item big kill && FF2 forces big kill not to show = big kill is not visible
+
+
+Mandatory variables: 
+* `name`
+* `index`
+
+Optional variables: 
+* `show` (def. "0")
+* `attributes` (def. "")
+
+**Note**: All items are given the attributes +200% damage bonus and +2 capture points. 
+
+```
+"weapon1"
+{
+	"name"				"tf_weapon_wrench"
+	"index"				"197" 
+	"show"				"1"
+	"attributes"			""
+}
+```
+
+Example
+======
 
 ```
 "character"
