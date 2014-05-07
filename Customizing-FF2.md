@@ -1,7 +1,7 @@
 Customizing FF2
 ============================
 
-CVARs
+Cvars
 ======
 
 * `ff2_announce "120"` - Amount of seconds to wait until FF2 info is displayed again.  0 to disable
