@@ -30,7 +30,7 @@ The optional variables are:
 * `lives` (def. "1")
 * `maxspeed` (def. "340")
 * `sound_block_vo` (def. "0") - Blocks class's normal lines 
-* `companion` (def. "") - You can have more than 2 bosses but Freak Fortress 2 only supports 2 bosses. 
+* `companion` (def. "") - You can have a max of 3 bosses this way
 * `ragedamage` (def. "1900")
 * `blocked` (def. "0")
 
