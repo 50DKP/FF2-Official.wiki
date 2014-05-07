@@ -104,12 +104,40 @@ This will give hale invulnerability when he loses one life.
 
 More information for the default abilities sub-plugin can be found in [[default_abilities.ff2]]. 
 
-Sounds for abilities
+Hale Sounds
+======
+
+Sounds are all optional, here are the keys for the sounds: 
+* `sound_begin` - The list of possible sounds played at the start of the round. 
+* `sound_kspree` - The list of possible sounds played when the hale is on a killing spree. 
+* `sound_win` - The list of possible sounds played when the hale wins the round. 
+* `sound_death` - The list of possible sounds played when the hale dies. 
+* `sound_lastman` - The list of possible sounds played when there's only one RED player left alive. 
+* `sound_hit` - The list of possible sounds played when the hale kills someone. 
+* sound_kill_CLASS
+	* `sound_kill_scout` - The list of possible sounds played when a scout gets killed by the hale. 
+	* `sound_kill_soldier` - The list of possible sounds played when a soldier gets killed by the hale. 
+	* `sound_kill_pyro` - The list of possible sounds played when a pyro gets killed by the hale. 
+	* `sound_kill_demoman` - The list of possible sounds played when a demoman gets killed by the hale. 
+	* `sound_kill_heavy` - The list of possible sounds played when a heavy gets killed by the hale. 
+	* `sound_kill_engineer` - The list of possible sounds played when a engineer gets killed by the hale. 
+	* `sound_kill_medic` - The list of possible sounds played when a medic gets killed by the hale. 
+	* `sound_kill_sniper` - The list of possible sounds played when a sniper gets killed by the hale. 
+	* `sound_kill_spy` - The list of possible sounds played when a spy gets killed by the hale. 
+* `sound_kill_buildable` - The list of possible sounds played when a sentry/dispenser/teleporter gets destroyed by the hale. 
+* `sound_stabbed` - The list of possible sounds played when the hale is backstabbed by a spy. 
+* `sound_ability` - The list of sounds played when abilities are being played. 
+* `catch_phrase` - The voice lines of the hale. 
+* `sound_bgm` - The background music/theme for the hale. 
+* `sound_precache` - The list of sounds that needs to be precached. BGM should be precached. 
+
+
+### Sounds for abilities
 
 ```
-"sound_ability"												//
+"sound_ability"
 {
-	"1"	"saxton_hale\lolwut_2.wav"							//
+	"1"	"saxton_hale\lolwut_2.wav"
 	"slot1"	"1"
 	"2"	"saxton_hale\vagineer_responce_rage_1.wav"
 	"3"	"saxton_hale\vagineer_responce_rage_2.wav"
@@ -119,6 +147,47 @@ Sounds for abilities
 	"slot5"	"1"
 }
 ```
+
+Hale Downloads
+======
+
+There are 3 types of downloads: 
+
+* `mod_download` - The list of model downloads, where are required model files will be downloaded (.mdl, .physx, etc...)
+* `mat_download` - The list of material downloads, where are required material files be downloaded (.vmt, .vtf)
+* `download` - The list of single file downloads (.mp3, .wav, etc...)
+
+```
+"mod_download"
+{
+	"1" "models\player\saxton_hale\saxton_hale"
+}
+"mat_download"
+{
+	"1" "materials\models\player\saxton_hale\eye"
+	"2" "materials\models\player\saxton_hale\hale_body"
+}
+"download"
+{
+	"1" "materials\models\player\saxton_hale\eyeball_l.vmt"
+	"2" "materials\models\player\saxton_hale\hale_body_normal.vtf"
+	"3" "sound\saxton_hale\saxton_hale_responce_start1.wav"
+}
+```
+This will force the player to download the following files:
+* `models\player\saxton_hale\saxton_hale.dx80.vtx`
+* `models\player\saxton_hale\saxton_hale.dx90.vtx`
+* `models\player\saxton_hale\saxton_hale.mdl`
+* `models\player\saxton_hale\saxton_hale.sw.vtx`
+* `models\player\saxton_hale\saxton_hale.vvd`
+* `materials\models\player\saxton_hale\eye.vmt`
+* `materials\models\player\saxton_hale\eye.vtf`
+* `materials\models\player\saxton_hale\hale_body.vmt`
+* `materials\models\player\saxton_hale\hale_body.vtf`
+* `materials\models\player\saxton_hale\eyeball_l.vmt`
+* `materials\models\player\saxton_hale\hale_body_normal.vtf`
+* `sound\saxton_hale\saxton_hale_responce_start1.wav`
+
 
 Example
 ======
