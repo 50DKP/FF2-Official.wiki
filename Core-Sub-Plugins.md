@@ -5,7 +5,7 @@ Freak Fortress 2 comes with several core sub-plugins that can be found under `ad
 
 These sub-plugins are: 
 * [[default_abilities.ff2]]
-* easter_abilities.ff2
+* [[easter_abilities.ff2]]
 * [[ff2_1st_set_abilities.ff2]]
 * [[rage_overlay.ff2]]
 * [[special_noanims.ff2]]
