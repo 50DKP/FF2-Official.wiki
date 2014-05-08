@@ -2,7 +2,7 @@
 "ff2_1st_set_abilities"
 ============================
 ```
-*Argument 0 - Ability Slot
+Argument 0 - Ability Slot
 	-1 - When Boss lost life (if he has over 1)
 	0 - Rage
 	1 - Brave Jump
