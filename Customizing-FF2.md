@@ -56,4 +56,4 @@ Making your own Freak
 
 Making your own sub-plugin
 ======
-* [[Sub-plugin]]
+* [[Sub-plugins]]
