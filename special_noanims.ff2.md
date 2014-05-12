@@ -5,7 +5,7 @@
 * `special_noanims` - Disable animations of Boss's model
 	* 1. - Custom Model Rotates (def.0)
 	
-* `rage_new_weapon` - Boss gets a weapon. Like a CBS' bow rage, but you set a weapon
+* `rage_new_weapon` - Boss gets a custom weapon
 	* 0. - slot of ability (def.0)
 		* -1. - When Boss lost life (if he has over 1)
 		* 0. - Rage
