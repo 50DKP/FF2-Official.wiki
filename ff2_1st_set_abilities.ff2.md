@@ -25,15 +25,11 @@ Rages
 	* 4. - clones' class number (def "")
 	* 5. - clones' ratio (def 0.0)
 		* **Clones' ratio** works like this:
-			* 1.0 - 10 alive, 20 dead = 10 minions
-			* 0.5 - 10 alive, 20 dead = 5 minions
-			* 0.5 - 30 alive, 0 dead = 0 minions
-			* 0.5 - 20 alive, 10 dead = 10 minions
-			* 0.3 - 20 alive, 10 dead = 3 minions
-			* 0.3 - 20 alive, 5 dead = 5 minions
-			* 0.0 - 20 alive, 10 dead = 10 minions
-			* 0.0 - 10 alive, 20 dead = 20 minions
-			* 0.0 - 2 alive, 28 dead = 28 minions
+			* 2.0 - 5 alive, 20 dead = 10 minions (5*2=10)
+			* 1.0 - 10 alive, 20 dead = 10 minions (10*1=10)
+			* 0.5 - 10 alive, 20 dead = 5 minions (10*0.5=5)
+			* 0.3 - 20 alive, 5 dead = 5 minions (20*0.3=6, but can only spawn 5)
+			* 0.0 - Respawns all the dead as minions, no matter how many players are alive
 	* 6. - clones' weapon classname (def "tf_weapon_bottle")
 	* 7. - clones' weapon index (def 191)
 	* 8. - clones' weapon attributes (def "68 ; -1")
