@@ -1,5 +1,5 @@
 ============================
-"default_abilities"
+Default Abilities
 ============================
 ```
 Argument 0 - Ability Slot
@@ -37,7 +37,7 @@ Charges (slot 2 or 3)
 	* 1. - Seconds to charge to 100% (def 1.5)
 	* 2. - Seconds to reload (def 5.0)
 	* 3. - Teleporter effect ("")
-* `charge_weightdown` - Weightdown
+* `charge_weightdown` - Weighdown
 
 ======
 Passive Abilities
