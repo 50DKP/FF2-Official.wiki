@@ -27,7 +27,7 @@ It should look something like this:
 
 Let's say I wanted to add a new boss called "Cool New Boss" to my server.  To do that, first find the name of Cool New Boss's configuration file (config).  Then, create a new line in `characters.cfg`, add the next number, and then add the name of the config.  For example, if Cool New Boss's config was called `coolnewboss.cfg`, you would enter `coolnewboss`.
 
-Here's what the new file looks like: 
+Here's what the new file might look like: 
 ```
 "Freak Fortress 2"
 {
