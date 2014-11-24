@@ -9,11 +9,11 @@ It should look something like this:
 ```
 "Freak Fortress 2"
 {
-	"1" 	"seeman"
-	"2" 	"seeldier"
-	"3" 	"demopan"
-	"4" 	"ninjaspy"
-	"5" 	"gentlespy"
+	"1"	"seeman"
+	"2"	"seeldier"
+	"3"	"demopan"
+	"4"	"ninjaspy"
+	"5"	"gentlespy"
 	//Comment the following lines out if you want FF2 bosses only (except the })
 	"6"	"saxtonhale"
 	"7"	"vagineer_hale"
