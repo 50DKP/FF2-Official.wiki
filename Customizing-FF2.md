@@ -22,7 +22,7 @@ The plugins listed below have official FF2 support.
 * [Goomba Stomp](https://forums.alliedmods.net/showthread.php?t=1017585)
 * [RTD](https://forums.alliedmods.net/showthread.php?t=75561)
 
-Making your own Freak
+Making your own Boss
 ======
 * [[Freak Configuration]]
 * [Model Creation](https://developer.valvesoftware.com/wiki/Model_Creation_Overview)
