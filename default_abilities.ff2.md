@@ -22,7 +22,6 @@ Rages
 	* 1. - Duration (def 5.0)
 * `rage_stunsg` - Stun SGs
 	* 1. - Duration (def 7.0)
-* `rage_preventtaunt` - Do not allow taunt until rage
 * `rage_instant_teleport` - Instant teleport to random enemy.
 
 ======
