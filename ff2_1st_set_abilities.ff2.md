@@ -64,9 +64,9 @@ Example
 	"name" "rage_cloneattack"
 	"arg1"	"1"
 	"arg2"	"1"
-	"arg3" "models\player\wonka.mdl"
+	"arg3" "models/player/wonka.mdl"
 	"arg4"	"5"
 	"plugin_name"	"ff2_1st_set_abilities"
 }
 ```
-This spawns a medic with melee weapon only and has the model `models\player\wonka.mdl`.
+This spawns a medic with melee weapon only and has the model `models/player/wonka.mdl`.
