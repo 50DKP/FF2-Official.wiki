@@ -3,7 +3,7 @@ Default Abilities
 ============================
 ```
 Argument 0 - Ability Slot
-	-1 - When Boss lost life (if he has over 1)
+	-1 - When Boss loses a life (if he has over 1)
 	0 - Rage
 	1 - Brave Jump
 	2 - Demopan's charge of targe, projectiles etc
@@ -17,11 +17,11 @@ Argument 0 - Ability Slot
 Rages
 ======
 * `rage_uber` - Uber-rage.
-	* 1. - Duration (def 5.0)
+	1. Duration (def 5.0)
 * `rage_stun` - Stun Rage
-	* 1. - Duration (def 5.0)
+	1. Duration (def 5.0)
 * `rage_stunsg` - Stun SGs
-	* 1. - Duration (def 7.0)
+	1. Duration (def 7.0)
 * `rage_instant_teleport` - Instant teleport to random enemy.
 
 ======
@@ -29,13 +29,13 @@ Charges (slot 2 or 3)
 ======
 
 * `charge_bravejump` - Brave Jump
-	* 1. - Seconds to charge to 100% (def 1.5)
-	* 2. - Seconds to reload (def 5.0)
-	* 3. - Force multiplier (ignored for ff2_old_jump 1) (def 1.0)
+	1. Seconds to charge to 100% (def 1.5)
+	2. Seconds to reload (def 5.0)
+	3. Force multiplier (ignored for ff2_old_jump 1) (def 1.0)
 * `charge_teleport` - Teleport to random enemy.
-	* 1. - Seconds to charge to 100% (def 1.5)
-	* 2. - Seconds to reload (def 5.0)
-	* 3. - Teleporter effect ("")
+	1. Seconds to charge to 100% (def 1.5)
+	2. Seconds to reload (def 5.0)
+	3. Teleporter effect ("")
 * `charge_weightdown` - Weighdown
 
 ======
