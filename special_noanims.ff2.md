@@ -21,7 +21,7 @@
 	* 7. Weapon's clip
 
 ======
-Example
+Examples
 ======
 There are some significant differences between these 2 examples-take a close look at `arg5` and `arg7`.  `arg5` makes the boss "reload" his weapon before being able to shoot, while `arg7` allows the boss to use the weapon immediately.  Use `arg7` for clipless weapons (minigun, flamethrower, etc).  However, `arg5` must also be set to **at least** 1 for clipless weapons to operate.
 ```
