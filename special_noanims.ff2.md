@@ -42,13 +42,13 @@ This gives the boss a Big Kill with 6 ammo and the `arg3` attributes when rage i
 ```
 "ability1"
 {
-	"name"		"rage_new_weapon"
-	"arg1"		"tf_weapon_minigun"
-	"arg2"		"15"
-	"arg3"		"1 ; 0.75 ; 15 ; 1 ; 32 ; 1 ; 266 ; 99" //1 is damage penalty, 15 is no random crits, 149 is bleeding duration, 32 is slow enemy on hit, 266 is penetrate multiple enemies
-	"arg4"		"0"
-	"arg5"		"1"
-	"arg6"		"1"
+	"name"			"rage_new_weapon"
+	"arg1"			"tf_weapon_minigun"
+	"arg2"			"15"
+	"arg3"			"1 ; 0.75 ; 15 ; 1 ; 32 ; 1 ; 266 ; 99"
+	"arg4"			"0"
+	"arg5"			"1"
+	"arg6"			"1"
 	"arg7"			"50" //weapon clip should be used for this type of weapon
 	"plugin_name"	"special_noanims"
 }
