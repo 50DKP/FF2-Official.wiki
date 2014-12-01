@@ -17,32 +17,32 @@ Argument 0 - Ability Slot
 Rages
 ======
 * `rage_cloneattack` - Seeldier's attack of the clones
-	1. Clones looks like a boss
-	2. Clones' attack mode
-		0. No weapons
-		1. Weapon as defined in args 6-10
-	3. Clones' model path (def "")
-	4. Clones' class number (def "")
-	5. Clones' ratio (def 0.0)
-		* The ratio works like this:
+	* 1. Clones looks like a boss
+	* 2. Clones' attack mode
+		* 0. No weapons
+		* 1. Weapon as defined in args 6-10
+	* 3. Clones' model path (def "")
+	* 4. Clones' class number (def "")
+	* 5. Clones' ratio (def 0.0)
+		* The ratio works as follows:
 			* 2.0 - 5 alive, 20 dead = 10 minions (5*2=10)
 			* 1.0 - 10 alive, 20 dead = 10 minions (10*1=10)
 			* 0.5 - 10 alive, 20 dead = 5 minions (10*0.5=5)
 			* 0.3 - 20 alive, 5 dead = 5 minions (20*0.3=6, but can only spawn 5)
 			* 0.0 - Respawns all the dead as minions, no matter how many players are alive
-	6. Clones' weapon classname (def "tf_weapon_bottle")
-	7. Clones' weapon index (def 191)
-	8. Clones' weapon attributes (def "68 ; -1")
-	9. Clones' weapon ammo (def 0)
-	10. Clones' weapon clip (def 0)
-	11. Clones' health points (def 0)
+	* 6. Clones' weapon classname (def "tf_weapon_bottle")
+	* 7. Clones' weapon index (def 191)
+	* 8. Clones' weapon attributes (def "68 ; -1")
+	* 9. Clones' weapon ammo (def 0)
+	* 10. Clones' weapon clip (def 0)
+	* 11. Clones' health points (def 0)
 * `rage_tradespam` - Demopan's Trade Spam, use rage_overlay for other bosses
 * `rage_cbs_bowrage` - CBS's bow rage
 * `rage_explosive_dance` - Seeman's Explosive Dance
-	1. Sound (def "")
+	* 1. Sound (def "")
 * `rage_matrix_attack` - Ninja Spy's slo-mo attack
-	1. Duration (def 2)-the ability automatically adds one second to whatever you select
-	2. Timescale (def 0.1)
+	* 1. Duration (def 2)-the ability automatically adds one second to whatever you select
+	* 2. Timescale (def 0.1)
 	
 ======
 Special Abilities
@@ -50,9 +50,9 @@ Special Abilities
 
 * `special_democharge` - Democharge
 * `special_dropprop` - Killed players drops physics prop
-	1. Model
-	2. Life duration
-	3. Remove player's ragdoll
+	* 1. Model
+	* 2. Life duration
+	* 3. Remove player's ragdoll
 * `special_cbs_multimelee` - Brutal Sniper's multiple melee
 
 ======
@@ -69,4 +69,4 @@ Example
 	"plugin_name"	"ff2_1st_set_abilities"
 }
 ```
-This spawns a medic with melee weapon only and has the model `models/player/wonka.mdl`.
+This spawns a medic with only a bottle (the default weapon if none is specified) and the model `models/player/wonka.mdl`.
