@@ -11,8 +11,8 @@ Example
 ```
 "ability1"
 {
-	"name"		"rage_overlay"
-	"arg1"		"someboss/lol_blockstuff"
+	"name"			"rage_overlay"
+	"arg1"			"someboss/lol_blockstuff"
 	"plugin_name"	"rage_overlay"
 }
 ```
