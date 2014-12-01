@@ -1,15 +1,14 @@
 # Easter Abilities
 ## Abilities
-`model_projectile_replace`
- 1. Projectile to replace
- 2. Model to replace projectile with
-
-`spawn_many_objects_on_kill` and `spawn_many_objects_on_death`
- 1. Object to spawn
- 2. Model to use for the object
- 3. Skin of the model
- 4. Number of objects to spawn (def. "14")
- 5. Objects' average distance away from the player (def. "30")
+* `model_projectile_replace`
+	* 1. Projectile to replace
+	* 2. Model to replace projectile with
+* `spawn_many_objects_on_kill` and `spawn_many_objects_on_death`
+	* 1. Object to spawn
+	* 2. Model to use for the object
+	* 3. Skin of the model
+	* 4. Number of objects to spawn (def. "14")
+	* 5. Objects' average distance away from the player (def. "30")
 
 **Note**: `spawn_many_objects_on_kill` spawns objects when the boss kills someone, while `spawn_many_objects_on_death` spawns objects when the *boss* dies.
 
