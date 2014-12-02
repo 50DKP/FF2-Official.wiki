@@ -1,9 +1,8 @@
 Freak Configuration
 ============================
-
 There are several variables to consider when making a custom boss for Freak Fortress 2. 
 
-The mandatory/essential variables are: 
+The required variables are: 
 * `name`
 * `class`
 	* 1. Scout
@@ -21,7 +20,7 @@ The mandatory/essential variables are:
 
 The optional variables are: 
 * `health_formula` (def. ((460+n)*n)^1.075)
-	* `n` means the number of players in RED team
+	* `n` (or `x`) means the number of players on the non-boss team
 	* `+` means "addition"
 	* `-` means "subtraction"
 	* `*` means "multiply by"
@@ -34,21 +33,20 @@ The optional variables are:
 * `ragedamage` (def. "1900")
 * `blocked` (def. "0")
 
-Boss Items
+Boss Weapons
 ======
+The boss needs weapons or else it will be a (pretty useless) civilian.
 
-The Freak Fortress 2 boss needs weapons or else it will be a civilian (and useless) hale. 
-
-The list of items indexes and attributes can be found under `\tf\scripts\items\items_game.txt`. 
+Item indexes are listed [here](http://optf2.com/440/items), and weapon attributes are listed [here](http://optf2.com/440/attributes).
 
 Weapons with index<=3 or 734 are **visible** while weapon indexes over 30 are not. 
 It is also possible to force the weapon to show. 
-However, the weapon will only show up if the hale player has the weapon. 
+However, the weapon will only show up if the boss has the weapon. 
 
 Eg: 
-* Hale player has the Big Kill = Big Kill is not visible
-* Hale player has the Big Kill AND FF2 forces Big Kill not to show = Big Kill is not visible
-* Hale player has the Big Kill AND FF2 forces Big Kill to show = **Big Kill is visible**
+* Boss has the Big Kill = Big Kill is not visible
+* Boss has the Big Kill AND FF2 forces Big Kill not to show = Big Kill is not visible
+* boss has the Big Kill AND FF2 forces Big Kill to show = **Big Kill is visible**
 
 Mandatory variables: 
 * `name`
@@ -58,7 +56,7 @@ Optional variables:
 * `show` (def. "0")
 * `attributes` (def. "")
 
-**Note**: All items are given the attributes +200% damage bonus and +2 capture points. 
+**Note**: All weapons are given the attributes +200% damage bonus and +2 capture rate.
 
 ```
 "weapon1"
@@ -66,7 +64,6 @@ Optional variables:
 	"name"				"tf_weapon_wrench"
 	"index"				"197" 
 	"show"				"1"
-	"attributes"			""
 }
 ```
 This will give the hale a wrench with +200% damage bonus and +2 capture points.
@@ -74,10 +71,9 @@ This will give the hale a wrench with +200% damage bonus and +2 capture points.
 
 Boss Abilities
 ======
-
 By default, Team Fortress 2 allows up to a maximum of 16 abilities, so go wild and make your boss as overpowered as possible. 
 
-Abilities are activated through sub-plugins. FF2 has several [[core sub-plugins]] that are included in the default download. 
+Abilities are activated through sub-plugins. FF2 has several [[core subplugins]] that are included in the default download. 
 
 ```
 "ability1"
@@ -87,7 +83,8 @@ Abilities are activated through sub-plugins. FF2 has several [[core sub-plugins]
 	"plugin_name"	"default_abilities"
 }
 ```
-This will give hale invulnerability when he uses his rage. 
+This will give the boss invulnerability when it rages.
+
 ```
 "ability1"
 {
@@ -97,40 +94,38 @@ This will give hale invulnerability when he uses his rage.
 	"plugin_name"	"default_abilities"
 }
 ```
-This will give hale invulnerability when he loses one life. 
+This will give the boss invulnerability when it loses a life.
 
-More information for the default abilities sub-plugin can be found in [[default_abilities.ff2]]. 
+More information for the default abilities subplugin can be found in [[default_abilities.ff2]].
 
 Hale Sounds
 ======
 
 Sounds are all optional, here are the keys for the sounds: 
-* `sound_begin` - The list of possible sounds played at the start of the round. 
-* `sound_kspree` - The list of possible sounds played when the hale is on a killing spree. 
-* `sound_win` - The list of possible sounds played when the hale wins the round. 
-* `sound_death` - The list of possible sounds played when the hale dies. 
-* `sound_lastman` - The list of possible sounds played when there's only one RED player left alive. 
-* `sound_hit` - The list of possible sounds played when the hale kills someone. 
-* sound_kill_CLASS
-	* `sound_kill_scout` - The list of possible sounds played when a scout gets killed by the hale. 
-	* `sound_kill_soldier` - The list of possible sounds played when a soldier gets killed by the hale. 
-	* `sound_kill_pyro` - The list of possible sounds played when a pyro gets killed by the hale. 
-	* `sound_kill_demoman` - The list of possible sounds played when a demoman gets killed by the hale. 
-	* `sound_kill_heavy` - The list of possible sounds played when a heavy gets killed by the hale. 
-	* `sound_kill_engineer` - The list of possible sounds played when a engineer gets killed by the hale. 
-	* `sound_kill_medic` - The list of possible sounds played when a medic gets killed by the hale. 
-	* `sound_kill_sniper` - The list of possible sounds played when a sniper gets killed by the hale. 
-	* `sound_kill_spy` - The list of possible sounds played when a spy gets killed by the hale. 
-* `sound_kill_buildable` - The list of possible sounds played when a sentry/dispenser/teleporter gets destroyed by the hale. 
-* `sound_stabbed` - The list of possible sounds played when the hale is backstabbed by a spy. 
-* `sound_ability` - The list of sounds played when abilities are being played. 
-* `catch_phrase` - The voice lines of the hale. 
-* `sound_bgm` - The background music/theme for the hale. 
-* `sound_precache` - The list of sounds that needs to be precached. 
-
+* `sound_begin` - The list of possible sounds played at the start of the round
+* `sound_kspree` - The list of possible sounds played when the boss is on a killing spree
+* `sound_win` - The list of possible sounds played when the boss wins the round
+* `sound_death` - The list of possible sounds played when the boss dies
+* `sound_lastman` - The list of possible sounds played when there's only one RED player left alive
+* `sound_hit` - The list of possible sounds played when the boss kills someone
+* sound_kill_<class>
+	* `sound_kill_scout` - The list of possible sounds played when a Scout gets killed by the boss
+	* `sound_kill_soldier` - The list of possible sounds played when a Soldier gets killed by the boss
+	* `sound_kill_pyro` - The list of possible sounds played when a Pyro gets killed by the boss
+	* `sound_kill_demoman` - The list of possible sounds played when a Demoman gets killed by the boss
+	* `sound_kill_heavy` - The list of possible sounds played when a Heavy gets killed by the boss
+	* `sound_kill_engineer` - The list of possible sounds played when an Engineer gets killed by the boss
+	* `sound_kill_medic` - The list of possible sounds played when a Medic gets killed by the boss
+	* `sound_kill_sniper` - The list of possible sounds played when a Sniper gets killed by the boss
+	* `sound_kill_spy` - The list of possible sounds played when a Spy gets killed by the boss
+* `sound_kill_buildable` - The list of possible sounds played when a sentry/dispenser/teleporter gets destroyed by the boss
+* `sound_stabbed` - The list of possible sounds played when the boss is backstabbed
+* `sound_ability` - The list of sounds played when abilities are being used
+* `catch_phrase` - The voice lines of the boss
+* `sound_bgm` - The background music/theme for the boss
+* `sound_precache` - The list of sounds that needs to be precached
 
 ### Sounds for abilities
-
 ```
 "sound_ability"
 {
@@ -145,7 +140,7 @@ Sounds are all optional, here are the keys for the sounds:
 }
 ```
 
-Hale Downloads
+Boss Downloads
 ======
 
 There are 3 types of downloads: 
@@ -157,38 +152,38 @@ There are 3 types of downloads:
 ```
 "mod_download"
 {
-	"1" "models\player\saxton_hale\saxton_hale"
+	"1" "models/player/saxton_hale/saxton_hale"
 }
 "mat_download"
 {
-	"1" "materials\models\player\saxton_hale\eye"
-	"2" "materials\models\player\saxton_hale\hale_body"
+	"1" "materials/models/player/saxton_hale/eye"
+	"2" "materials/models/player/saxton_hale/hale_body"
 }
 "download"
 {
-	"1" "materials\models\player\saxton_hale\eyeball_l.vmt"
-	"2" "materials\models\player\saxton_hale\hale_body_normal.vtf"
-	"3" "sound\saxton_hale\saxton_hale_responce_start1.wav"
+	"1" "materials/models/player/saxton_hale/eyeball_l.vmt"
+	"2" "materials/models/player/saxton_hale/hale_body_normal.vtf"
+	"3" "sound/saxton_hale/saxton_hale_responce_start1.wav"
 }
 ```
+
 This will force the player to download the following files:
-* `models\player\saxton_hale\saxton_hale.dx80.vtx`
-* `models\player\saxton_hale\saxton_hale.dx90.vtx`
-* `models\player\saxton_hale\saxton_hale.mdl`
-* `models\player\saxton_hale\saxton_hale.sw.vtx`
-* `models\player\saxton_hale\saxton_hale.vvd`
-* `materials\models\player\saxton_hale\eye.vmt`
-* `materials\models\player\saxton_hale\eye.vtf`
-* `materials\models\player\saxton_hale\hale_body.vmt`
-* `materials\models\player\saxton_hale\hale_body.vtf`
-* `materials\models\player\saxton_hale\eyeball_l.vmt`
-* `materials\models\player\saxton_hale\hale_body_normal.vtf`
-* `sound\saxton_hale\saxton_hale_responce_start1.wav`
+* `models/player/saxton_hale/saxton_hale.dx80.vtx`
+* `models/player/saxton_hale/saxton_hale.dx90.vtx`
+* `models/player/saxton_hale/saxton_hale.mdl`
+* `models/player/saxton_hale/saxton_hale.sw.vtx`
+* `models/player/saxton_hale/saxton_hale.vvd`
+* `materials/models/player/saxton_hale/eye.vmt`
+* `materials/models/player/saxton_hale/eye.vtf`
+* `materials/models/player/saxton_hale/hale_body.vmt`
+* `materials/models/player/saxton_hale/hale_body.vtf`
+* `materials/models/player/saxton_hale/eyeball_l.vmt`
+* `materials/models/player/saxton_hale/hale_body_normal.vtf`
+* `sound/saxton_hale/saxton_hale_responce_start1.wav`
 
 
 Example
 ======
-
 ```
 "character"
 {
