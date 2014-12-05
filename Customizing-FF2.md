@@ -24,7 +24,7 @@ The plugins listed below have official FF2 support.
 
 Making your own Boss
 ======
-* [[Freak Configuration]]
+* [[Boss Configuration]]
 * [Model Creation](https://developer.valvesoftware.com/wiki/Model_Creation_Overview)
 * [Polycount Forum](http://www.polycount.com/forum)
 
