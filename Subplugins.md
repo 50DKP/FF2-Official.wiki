@@ -25,11 +25,11 @@ But we don't really need to care about the slot number, what really matters is t
 
 ```sourcepawn
 ....
-if (!strcmp(ability_name, "rage_uber"))
+if(!strcmp(ability_name, "rage_uber"))
 {
 	Rage_Uber(ability_name, boss, slot);
 }
-else if (!strcmp(ability_name, "rage_cloneattack"))
+else if(!strcmp(ability_name, "rage_cloneattack"))
 {
 	Rage_Cloneattack(ability_name, boss);
 }
