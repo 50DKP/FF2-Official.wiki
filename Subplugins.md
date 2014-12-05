@@ -63,6 +63,8 @@ Example
 
 #define PLUGIN_VERSION "Example"
 
+new Handle:OnHaleRage=INVALID_HANDLE;
+
 public Plugin:myinfo=
 {
 	name="Very good subplugin",
@@ -71,11 +73,9 @@ public Plugin:myinfo=
 	version=PLUGIN_VERSION,
 };
 
-new Handle:OnHaleRage=INVALID_HANDLE;
-
 public APLRes:AskPluginLoad2(Handle:myself, bool:late, String:error[], err_max)
 {
-	OnHaleRage = CreateGlobalForward("VSH_OnDoRage", ET_Hook, Param_FloatByRef);	
+	OnHaleRage=CreateGlobalForward("VSH_OnDoRage", ET_Hook, Param_FloatByRef);	
 	
 	return APLRes_Success;
 }
