@@ -59,7 +59,7 @@ Example
 #include <tf2_stocks>
 #include <morecolors>
 #include <freak_fortress_2>
-#include <freak_fortress_2_subplugin>  //Provides this_ability_name, this_plugin_name, etc.
+#include <freak_fortress_2_subplugin>  //Provides ability_name, this_plugin_name, etc.
 
 #define PLUGIN_VERSION "Example"
 
