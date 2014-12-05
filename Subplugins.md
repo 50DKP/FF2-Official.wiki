@@ -23,7 +23,7 @@ new slot=FF2_GetAbilityArgument(boss, this_plugin_name, ability_name, 0);
 ```
 But we don't really need to care about the slot number, what really matters is the ability that is being called. 
 
-```
+```sourcepawn
 ....
 if (!strcmp(ability_name, "rage_uber"))
 {
@@ -48,7 +48,7 @@ Rage_Cloneattack(const String:ability_name[], boss)
 
 Example
 ======
-```
+```sourcepawn
 //Don't forget to rename the compiled plugin to *.ff2
 
 #pragma semicolon 1
@@ -59,7 +59,7 @@ Example
 #include <tf2_stocks>
 #include <morecolors>
 #include <freak_fortress_2>
-#include <freak_fortress_2_subplugin>
+#include <freak_fortress_2_subplugin>  //Provides this_ability_name, this_plugin_name, etc.
 
 #define PLUGIN_VERSION "Example"
 
