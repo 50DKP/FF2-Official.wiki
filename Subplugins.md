@@ -160,6 +160,30 @@ Rage_Stun(const String:ability_name[], boss)
 }
 ```
 
-Additionally, one can check if a boss has a certain ability, even if it's from a different subplugin. For this, we use **FF2_HasAbility(boss, this_plugin_name, ability_name)***
-```sourcepawn
+Additionally, one can check if a boss has a certain ability, even if it's from a different subplugin. For this, we use **FF2_HasAbility(boss, this_plugin_name, ability_name)*** as one way for plugins to interact with one another
 
+Let's say we want to prevent 'rage_cloneattack' if the boss has 'rage_stun'
+```sourcepawn
+	if(!strcmp(ability_name, "rage_cloneattack"))
+	{
+		if(!FF2_HasAbility(boss, "default_abilities", "rage_stun"))
+		{
+			Rage_Clone(ability_name, boss);
+		}
+	}
+```
+
+Lets say you want to yield a different result:
+```sourcepawn
+	if(!strcmp(ability_name, "rage_cloneattack"))
+	{
+		if(FF2_HasAbility(boss, "default_abilities", "rage_stun"))
+		{
+			Rage_Clone2(ability_name, boss);
+		}
+		else
+		{
+			Rage_Clone(ability_name, boss);
+		}
+	}
+```
