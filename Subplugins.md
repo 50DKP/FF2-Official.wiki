@@ -184,3 +184,30 @@ Let's say you want to use a different version of 'rage_cloneattack' if the boss 
 		}
 	}
 ```
+
+Another way for subplugins to interact is the use of reflection. Due to load order concerns, natives may not work correctly as a way for subplugins to intereact. To use reflection, we require a 'public' analogue. Here is an example:
+
+
+On the original subplugin:
+```sourcepawn
+public Rage_Stun(const String:ability_name[], boss)
+{
+	new Float:bossPosition[3], Float:targetPosition[3];
+	new Float:duration=FF2_GetAbilityArgumentFloat(boss, this_plugin_name, ability_name, 1, 5.0);
+	new client=GetClientOfUserId(FF2_GetBossUserId(boss));
+	new Float:distance=FF2_GetRageDist(boss, this_plugin_name, ability_name);
+	GetEntPropVector(client, Prop_Send, "m_vecOrigin", bossPosition);
+	for(new target=1; target<=MaxClients; target++)
+	{
+		if(IsClientInGame(target) && IsPlayerAlive(target) && GetClientTeam(target)!=BossTeam)
+		{
+			GetEntPropVector(target, Prop_Send, "m_vecOrigin", targetPosition);
+			if(!TF2_IsPlayerInCondition(target, TFCond_Ubercharged) && (GetVectorDistance(bossPosition, targetPosition)<=distance))
+			{
+				TF2_StunPlayer(target, duration, 0.0, TF_STUNFLAGS_GHOSTSCARE|TF_STUNFLAG_NOSOUNDOREFFECT, client);
+				CreateTimer(duration, RemoveEntity, EntIndexToEntRef(AttachParticle(target, "yikes_fx", 75.0)));	
+			}
+		}
+	}
+}
+```
