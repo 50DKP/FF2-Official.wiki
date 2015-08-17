@@ -116,7 +116,7 @@ public Action:FF2_OnAbility2(boss, const String:plugin_name[], const String:abil
 	}
 	else if(!strcmp(ability_name, "rage_friendlyfire"))
 	{
-		ServerCommand("mp_friendlyfire 1");
+			SetConVarBool(FindConvar("mp_friendlyfire"), true);
 		CreateTimer(FF2_GetAbilityArgumentFloat(boss, this_plugin_name, ability_name, 1, 5.0), Timer_StopFriendlyFire);
 	}
 	else if(!strcmp(ability_name, "rage_stun"))
@@ -134,7 +134,7 @@ public Action:Timer_StopSpeed(Handle:timer, any:boss)
 
 public Action:Timer_StopFriendlyFire(Handle:timer)
 {
-	ServerCommand("mp_friendlyfire 0");
+	SetConVarBool(FindConvar("mp_friendlyfire"), false);
 	return Plugin_Continue;
 }
 
@@ -159,3 +159,7 @@ Rage_Stun(const String:ability_name[], boss)
 	}
 }
 ```
+
+Additionally, one can check if a boss has a certain ability, even if it's from a different subplugin. For this, we use **FF2_HasAbility(boss, this_plugin_name, ability_name)***
+```sourcepawn
+
