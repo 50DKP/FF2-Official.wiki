@@ -235,7 +235,7 @@ stock Handle:FindPlugin(String: pluginName[])
 }
 ```
 
-Now we make the reflective call on subplugin b:
+Now we make the reflective call on subplugin B:
 ```sourcepawn
 stock Rage_Stun(boss, client, Float:duration, Float:distance)
 {
@@ -260,4 +260,13 @@ stock Rage_Stun(boss, client, Float:duration, Float:distance)
 		LogError("ERROR: Unable to initialize default_abilities_myedition:Rage_Stun(). Make sure this plugin exists!");
 	}
 }
+```
+
+Now, it'll use Rage_Stun if it's able to find it, otherwise, it won't use it.
+```sourcepawn
+	if(!strcmp(ability_name, "rage_cloneattack"))
+	{
+		Rage_Clone(ability_name, boss);
+		Rage_Stun(boss, GetClientOfUserId(FF2_GetBossUserId(boss)), FF2_GetAbilityArgumentFloat(boss, this_plugin_name, ability_name, 1, 5.0), FF2_GetRageDist(boss, this_plugin_name, ability_name));
+	}
 ```
