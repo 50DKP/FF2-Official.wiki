@@ -185,7 +185,7 @@ Let's say you want to use a different version of 'rage_cloneattack' if the boss 
 	}
 ```
 
-Another way for subplugins to interact is the use of reflection. Due to load order concerns, natives may not work correctly as a way for subplugins to intereact. To use reflection, we require a 'public' analogue. Here is an example:
+Another way for subplugins to interact is the use of reflection. Due to load order concerns and compatibility reasons, natives may not work correctly as a way for subplugins to intereact. To use reflection, we require a 'public' analogue. Here is an example:
 
 
 On subplugin A, which we'll call 'default_abilities_myedition':
