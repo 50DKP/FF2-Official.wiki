@@ -262,6 +262,8 @@ stock Rage_Stun(boss, client, Float:duration, Float:distance)
 }
 ```
 
+For string values, use Call_PushString(stringname) instead of Call_PushCell(value). If the ability is also meant to return a value, use Call_Finish(result).
+
 Now, it'll use Rage_Stun if it's able to find it, otherwise, it won't use it.
 ```sourcepawn
 	if(!strcmp(ability_name, "rage_cloneattack"))
