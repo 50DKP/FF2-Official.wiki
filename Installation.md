@@ -2,7 +2,7 @@ Installation
 ============================
 
 Requirements:
-* [MetaMod:Source 1.10.6] (http://www.metamodsource.net/snapshots) 
+* [MetaMod:Source 1.10.5] (http://www.metamodsource.net/snapshots) 
 * [SourceMod 1.7.3](http://www.sourcemod.net/downloads.php)
 * [SDK Hooks](https://forums.alliedmods.net/showthread.php?t=106748)
 * [TF2 Items](https://forums.alliedmods.net/showthread.php?t=115100)
