@@ -188,14 +188,11 @@ Let's say you want to use a different version of 'rage_cloneattack' if the boss 
 Another way for subplugins to interact is the use of reflection. Due to load order concerns, natives may not work correctly as a way for subplugins to intereact. To use reflection, we require a 'public' analogue. Here is an example:
 
 
-On the original subplugin:
+On subplugin A, which we'll call 'default_abilities_myedition':
 ```sourcepawn
-public Rage_Stun(const String:ability_name[], boss)
+public Rage_Stun(boss, client, Float:duration, Float:distance)
 {
 	new Float:bossPosition[3], Float:targetPosition[3];
-	new Float:duration=FF2_GetAbilityArgumentFloat(boss, this_plugin_name, ability_name, 1, 5.0);
-	new client=GetClientOfUserId(FF2_GetBossUserId(boss));
-	new Float:distance=FF2_GetRageDist(boss, this_plugin_name, ability_name);
 	GetEntPropVector(client, Prop_Send, "m_vecOrigin", bossPosition);
 	for(new target=1; target<=MaxClients; target++)
 	{
@@ -208,6 +205,59 @@ public Rage_Stun(const String:ability_name[], boss)
 				CreateTimer(duration, RemoveEntity, EntIndexToEntRef(AttachParticle(target, "yikes_fx", 75.0)));	
 			}
 		}
+	}
+}
+```
+
+Now, for subplugin B, we want to call rage_stun from subplugin A. First we want to make sure the plugin exists, so we add this stock:
+```sourcepawn
+stock Handle:FindPlugin(String: pluginName[])
+{
+	new String: buffer[256];
+	new String: path[PLATFORM_MAX_PATH];
+	new Handle: iter = GetPluginIterator();
+	new Handle: pl = INVALID_HANDLE;
+	
+	while (MorePlugins(iter))
+	{
+		pl = ReadPlugin(iter);
+		Format(path, sizeof(path), "freaks/%s.ff2", pluginName);
+		GetPluginFilename(pl, buffer, sizeof(buffer));
+		if (!StrContains(buffer, path, false))
+			break;
+		else
+			pl = INVALID_HANDLE;
+	}
+	
+	CloseHandle(iter);
+
+	return pl;
+}
+```
+
+Now we make the reflective call on subplugin b:
+```sourcepawn
+stock Rage_Stun(boss, client, Float:duration, Float:distance)
+{
+	new Handle:plugin = FindPlugin("default_abilities_myedition");
+	if (plugin != INVALID_HANDLE)
+	{
+		new Function:func = GetFunctionByName(plugin, "Rage_Stun");
+		if (func != INVALID_FUNCTION)
+		{
+			Call_StartFunction(plugin, func);
+			Call_PushCell(boss);
+			Call_PushCell(client);
+			Call_PushCell(duration);
+			Call_PushCell(distance);
+			Call_Finish();
+		}
+		else
+			LogError("ERROR: Unable to initialize default_abilities_myedition:Rage_Stun()");
+	}
+	else
+	{
+		LogError("ERROR: Unable to initialize default_abilities_myedition:Rage_Stun(). Make sure this plugin exists!");
 	}
 }
 ```
