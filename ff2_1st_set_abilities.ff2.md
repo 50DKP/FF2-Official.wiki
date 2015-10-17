@@ -36,6 +36,9 @@ Rages
 	* 9. Clones' weapon ammo (def 0)
 	* 10. Clones' weapon clip (def 0)
 	* 11. Clones' health points (def 0)
+	* 12. Will Clones are slayed if their summoner dies? 
+		* 0 - Minions aren't slayed if their summoner dies
+		* 1 - Minions are slayed if their summoner dies.
 * `rage_tradespam` - Demopan's Trade Spam, use rage_overlay for other bosses
 * `rage_cbs_bowrage` - CBS's bow rage
 * `rage_explosive_dance` - Seeman's Explosive Dance
