@@ -19,7 +19,7 @@ The required variables are:
 * `description_en`
 
 The optional variables are: 
-* `health_formula` (def. ((460+n)*n)^1.075)
+* `health_formula` (def. ((760+n)*(n-1))^1.075)
 	* `n` (or `x`) means the number of players on the non-boss team
 	* `+` means "addition"
 	* `-` means "subtraction"
