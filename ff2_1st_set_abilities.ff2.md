@@ -15,9 +15,7 @@ Argument 0 - Ability Slot
 Note: Slots 2-6 not implemented. Don't use them.
 To-do: Implement them
 ```
-======
 ***Rages***
-======
 * `rage_cloneattack` - Seeldier's attack of the clones
 	* 1. Clones looks like a boss
 	* 2. Clones' attack mode
