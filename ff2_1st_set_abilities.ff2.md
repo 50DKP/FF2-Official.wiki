@@ -16,7 +16,7 @@ Note: Slots 2-6 not implemented. Don't use them.
 To-do: Implement them
 ```
 ======
-Rages
+***Rages***
 ======
 * `rage_cloneattack` - Seeldier's attack of the clones
 	* 1. Clones looks like a boss
@@ -51,9 +51,7 @@ Rages
 	* 3. Hidden argument. Usage: unknown (def 0.2)
 
 	
-======
-Special Abilities
-======
+***Special Abilities***
 
 * `special_democharge` - Democharge
 * `special_dropprop` - Killed players drops physics prop
@@ -62,9 +60,7 @@ Special Abilities
 	* 3. Remove player's ragdoll
 * `special_cbs_multimelee` - Brutal Sniper's multiple melee
 
-======
-Example
-======
+***Example***
 ```
 "ability1"
 {
