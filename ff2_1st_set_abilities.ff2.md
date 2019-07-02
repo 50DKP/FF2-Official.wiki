@@ -12,6 +12,8 @@ Argument 0 - Ability Slot
 	5 - Boss killed (not used for sounds)
 	6 - Boss backstabbed (not used for sounds)
 	7..9 - Not used.
+
+Note: Slots 2-6 not implemented. Don't use them.
 ```
 ======
 Rages
@@ -46,6 +48,8 @@ Rages
 * `rage_matrix_attack` - Ninja Spy's slo-mo attack
 	* 1. Duration (def 2)-the ability automatically adds one second to whatever you select
 	* 2. Timescale (def 0.1)
+	* 3. Hidden argument. Usage: unknown (def 0.2)
+
 	
 ======
 Special Abilities
