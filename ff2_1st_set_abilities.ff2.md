@@ -1,8 +1,5 @@
-/*
-============================
-FF2 1st Set Abilities
-============================
-*/
+
+***FF2 1st Set Abilities***
 ```
 Argument 0 - Ability Slot
 	-1 - When Boss loses a life (if he has over 1)
