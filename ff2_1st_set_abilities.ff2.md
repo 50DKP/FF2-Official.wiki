@@ -14,6 +14,7 @@ Argument 0 - Ability Slot
 	7..9 - Not used.
 
 Note: Slots 2-6 not implemented. Don't use them.
+To-do: Implement them
 ```
 ======
 Rages
