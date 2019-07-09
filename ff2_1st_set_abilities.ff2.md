@@ -2,6 +2,7 @@
 ***FF2 1st Set Abilities***
 ```
 Argument 0 - Ability Slot
+	-2 - Invalid slot
 	-1 - When Boss loses a life (if he has over 1)
 	0 - Rage
 	1 - Brave Jump
@@ -12,8 +13,7 @@ Argument 0 - Ability Slot
 	6 - Boss backstabbed (not used for sounds)
 	7..9 - Not used.
 
-Note: Slots 2-6 not implemented. Don't use them.
-To-do: Implement them
+Note: Slots 1-9 not implemented. They will be called every 0.2s. Implementation coming soon
 ```
 ***Rages***
 * `rage_cloneattack` - Seeldier's attack of the clones
