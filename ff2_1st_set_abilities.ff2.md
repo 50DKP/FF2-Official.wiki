@@ -2,7 +2,7 @@
 ***FF2 1st Set Abilities***
 ```
 Argument 0 - Ability Slot
-	-2 - Invalid slot
+	-2 - Invalid slot(will be internally used by FF2 for detecting missing "arg0" argument). Don't use!
 	-1 - When Boss loses a life (if he has over 1)
 	0 - Rage
 	1 - Brave Jump
