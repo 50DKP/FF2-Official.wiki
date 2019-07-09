@@ -5,7 +5,7 @@ Argument 0 - Ability Slot
 	-2 - Invalid slot(will be internally used by FF2 for detecting missing "arg0" argument). Don't use!
 	-1 - When Boss loses a life (if he has over 1)
 	0 - Rage
-	1 - Brave Jump
+	1 - Used by charging brave Jump. Fired every 0.2s
 	2 - Demopan's charge of targe, projectiles etc
 	3 - Weighdown
 	4 - Killed player (not used for sounds)
