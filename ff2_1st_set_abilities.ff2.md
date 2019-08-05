@@ -11,9 +11,10 @@ Argument 0 - Ability Slot
 	4 - Killed player (not used for sounds)
 	5 - Boss killed (not used for sounds)
 	6 - Boss backstabbed (not used for sounds)
-	7..9 - Not used.
+        7 - Boss market gardened (not used for sounds)
+	8..9 - Not used.
 
-Note: Slots 1-9 not implemented. They are called every 0.2s. Implementation coming soon
+Note: Slots 1-9 not implemented. ~~They are called every 0.2s.~~ Implementation coming soon
 ```
 ***Rages***
 * `rage_cloneattack` - Seeldier's attack of the clones
