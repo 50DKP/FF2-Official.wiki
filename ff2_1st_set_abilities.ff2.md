@@ -14,7 +14,7 @@ Argument 0 - Ability Slot
         7 - Boss market gardened (not used for sounds)
 	8..9 - Not used.
 
-Note: Slots 1-9 not implemented. ~~They are called every 0.2s.~~ Implementation coming soon
+Note: Slots 8-9 not implemented. They are NOT called every 0.2s now. Implementation coming soon. Info applies for FF2 1.11.0
 ```
 ***Rages***
 * `rage_cloneattack` - Seeldier's attack of the clones
