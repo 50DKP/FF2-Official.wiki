@@ -73,6 +73,7 @@ override it by adding `"slot"    "X"`, where `X` is the slot number
 	"duration"	"10.0"			//Duration of uber
 	"plugin_name"	"default_abilities"	//Sub-plugin being called
 }
+
 "ability2"
 {
 	"name"		"charge_weightdown"	//Ability name
