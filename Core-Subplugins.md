@@ -4,7 +4,7 @@ Core Subplugins
 Freak Fortress 2 comes with several core subplugins that can be found under `addons/sourcemod/plugins/freaks`. 
 
 These subplugins are: 
-* [[default_abilities.ff2]]
+* [[Default Abilities (default_abilities.ff2)]]
 * [[easter_abilities.ff2]]
 * [[ff2_1st_set_abilities.ff2]]
 * [[rage_overlay.ff2]]
