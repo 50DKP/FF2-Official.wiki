@@ -39,7 +39,7 @@ override it by adding `"slot"    "X"`, where `X` is the slot number
 | `slot`    |     `arg0`    |       0     | Slot of the ability | Value must be 1 | 
 | `charge time`    |     `arg1`    |       1.5    | Time, needed for making 100% powerful super jump | N/A | 
 | `cooldown`    |     `arg2`    |       5.0    | Cooldown after super jump | N/A | 
-| `force multiplier`    |     `arg3`    |       5.0    | Force multiplier | ignored if ff2_old_jump=1 | 
+| `force multiplier`    |     `arg3`    |       1.0    | Force multiplier | ignored if ff2_old_jump=1 | 
 
 * `charge_teleport` - Teleport to random enemy.
 
