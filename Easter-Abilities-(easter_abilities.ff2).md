@@ -3,15 +3,21 @@
 ## Abilities
 
 * `model_projectile_replace`
-	* 1. Projectile to replace
-	* 2. Model to replace projectile with
+
+| Argument name    | Old name | Default value | Description | Note | 
+| ------------- | ------------- | ------------- | -------------      |  ------- |
+| `classname`    |     `arg1`    | N/A           | The type(classname) of projectile to replace |  N/A | 
+| `model`    |     `arg2`    | N/A           | The model to replace projectile with |  Bad/Missing model might crash the server | 
 
 * `spawn_many_objects_on_kill` and `spawn_many_objects_on_death`
-	* 1. Object to spawn
-	* 2. Model to use for the object
-	* 3. Skin of the model
-	* 4. Number of objects to spawn (def. "14")
-	* 5. Objects' average distance away from the player (def. "30")
+
+| Argument name    | Old name | Default value | Description | Note | 
+| ------------- | ------------- | ------------- | -------------      |  ------- |
+| `classname`    |     `arg1`    | N/A           | The type(classname) of object to spawn |  N/A | 
+| `model`    |     `arg2`    | N/A           | Model to use for the object | Bad/Missing model might crash the server | 
+| `skin`    |     `arg3`    | N/A           | Skin of the model |  N/A | 
+| `amount`    |     `arg4`    | 14           | Number of objects to spawn |  N/A | 
+| `distance`    |     `arg5`    | 30           | Objects' average distance away from the player |  N/A | 
 
 **Note**: `spawn_many_objects_on_kill` spawns objects when the boss kills someone, while `spawn_many_objects_on_death` spawns objects when the *boss* dies.
 
@@ -20,18 +26,19 @@
 "ability1"
 {
 	"name"			"model_projectile_replace"
-	"arg1"			"tf_projectile_pipe"  //Replace grenade models
-	"arg2"			"models/player/saxton_hale/w_easteregg.mdl"  //Make the grenade look like an easter egg
+	"classname"		"tf_projectile_pipe"  //Replace grenade models
+	"model"			"models/player/saxton_hale/w_easteregg.mdl"  //Make the grenade look like an easter egg
 	"plugin_name"	"easter_abilities"
 }
+
 "ability2"
 {
 	"name"			"spawn_many_objects_on_kill"
-	"arg1"			"tf_ammo_pack"  //Spawn an ammo pack
-	"arg2"			"models/player/saxton_hale/w_easteregg.mdl"  //Make the ammo pack look like an easter egg
-	"arg3"			"1"  //Ammo pack's skin
-	"arg4"			"5"  //Number of ammo packs to spawn
-	"arg5"			"30.0"  //Distance away from the player killed to spawn the ammo packs
+	"classname"		"tf_ammo_pack"  //Spawn an ammo pack
+	"model"			"models/player/saxton_hale/w_easteregg.mdl"  //Make the ammo pack look like an easter egg
+	"skin"			"1"  //Ammo pack's skin
+	"amount"		"5"  //Number of ammo packs to spawn
+	"distance"		"30.0"  //Distance away from the player killed to spawn the ammo packs
 	"plugin_name"	"easter_abilities"
 }
 ```
