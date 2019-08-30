@@ -1,8 +1,11 @@
 # Easter Abilities
+
 ## Abilities
+
 * `model_projectile_replace`
 	* 1. Projectile to replace
 	* 2. Model to replace projectile with
+
 * `spawn_many_objects_on_kill` and `spawn_many_objects_on_death`
 	* 1. Object to spawn
 	* 2. Model to use for the object
