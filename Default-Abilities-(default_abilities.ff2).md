@@ -17,7 +17,7 @@ override it by adding `"slot"    "X"`, where `X` is the slot number
 
 | Argument name    | Old name | Default value | Description | Note | 
 | ------------- | ------------- | ------------- | -------------      | ------- |
-| `duration`    |     `arg1`    |       5.0     | The duration of the stun effect| N/A | 
+| `duration`    |     `arg1`    |       5.0     | The duration of the stun| N/A | 
 * `rage_stunsg` - Stun sentry guns
 
 | Argument name    | Old name | Default value | Description | Note | 
