@@ -22,7 +22,7 @@ override it by adding `"slot"    "X"`, where `X` is the slot number
 
 | Argument name    | Old name | Default value | Description | Note | 
 | ------------- | ------------- | ------------- | -------------      | ------- |
-| `duration`    |     `arg1`    |       7.0     | The duration of the stunned sentry effect| N/A | 
+| `duration`    |     `arg1`    |       7.0     | Duration of the effect| N/A | 
 * `rage_instant_teleport` - Instantly teleport to a random enemy
 
 **No arguments**
