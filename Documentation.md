@@ -1,6 +1,6 @@
 * [[Core Subplugins]]
 	* [[Default Abilities (default_abilities.ff2)]]
-	* [[easter_abilities.ff2]]
+	* [[Easter Abilities (easter_abilities.ff2)]]
 	* [[ff2_1st_set_abilities.ff2]]
 	* [[rage_overlay.ff2]]
 	* [[special_noanims.ff2]]
