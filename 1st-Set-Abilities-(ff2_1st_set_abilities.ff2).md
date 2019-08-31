@@ -69,7 +69,7 @@
 	"name" "rage_cloneattack"
 	"custom model"	"1"
 	"weapon mode"	"1"
-	"arg3" "models/player/wonka.mdl"
+	"model" "models/player/wonka.mdl"
 	"class"	"5"
 	"plugin_name"	"ff2_1st_set_abilities"
 }
