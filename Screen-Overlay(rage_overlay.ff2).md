@@ -1,5 +1,7 @@
 # Screen Overlay
 
+**Note:** All abilities listed need to have the `slot` argument when named arguments are used, even If it is not significant for the ability.
+
 ## rage_overlay
 
 * `rage_overlay` - Temporarily block players' screens with an overlay
