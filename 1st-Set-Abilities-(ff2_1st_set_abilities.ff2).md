@@ -67,10 +67,10 @@
 "ability1"
 {
 	"name" "rage_cloneattack"
-	"arg1"	"1"
-	"arg2"	"1"
+	"custom model"	"1"
+	"weapon mode"	"1"
 	"arg3" "models/player/wonka.mdl"
-	"arg4"	"5"
+	"class"	"5"
 	"plugin_name"	"ff2_1st_set_abilities"
 }
 ```
