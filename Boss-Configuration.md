@@ -1,5 +1,4 @@
-Freak Configuration
-============================
+## Freak Configuration
 There are several variables to consider when making a custom boss for Freak Fortress 2. 
 
 The required variables are: 
@@ -33,20 +32,10 @@ The optional variables are:
 * `ragedamage` (def. "1900")
 * `blocked` (def. "0")
 
-Boss Weapons
-======
+## Boss Weapons
 The boss needs weapons or else it will be a (pretty useless) civilian.
 
 Item indexes are listed [here](http://optf2.com/440/items), and weapon attributes are listed [here](http://optf2.com/440/attributes).
-
-Weapons with index<=3 or 734 are **visible** while weapon indexes over 30 are not. 
-It is also possible to force the weapon to show. 
-However, the weapon will only show up if the boss has the weapon. 
-
-Eg: 
-* Boss has the Big Kill = Big Kill is not visible
-* Boss has the Big Kill AND FF2 forces Big Kill not to show = Big Kill is not visible
-* boss has the Big Kill AND FF2 forces Big Kill to show = **Big Kill is visible**
 
 Mandatory variables: 
 * `name`
@@ -69,12 +58,13 @@ Optional variables:
 This will give the hale a wrench with +200% damage bonus and +2 capture points.
 
 
-Boss Abilities
-======
-By default, Freak Fortress 2 allows up to a maximum of ~~16~~ 32 abilities, so go wild and make your boss as overpowered as possible. 
+## Boss Abilities
+By default, Freak Fortress 2 allows up to a maximum of 32 abilities, so go wild and make your boss as overpowered as possible. 
 
 Abilities are activated through sub-plugins. FF2 has several [[core subplugins]] that are included in the default download. 
 
+
+### Slot system
 ```
 Argument 0 - Ability Slot
 	-2 - Invalid slot(will be internally used by FF2 for detecting missing "arg0" argument). Don't use!
@@ -115,8 +105,7 @@ This will give the boss invulnerability when it loses a life.
 
 More information for the default abilities subplugin can be found in [[default_abilities.ff2]].
 
-Hale Sounds
-======
+## Hale Sounds
 
 Sounds are all optional, here are the keys for the sounds: 
 * `sound_begin` - The list of possible sounds played at the start of the round
