@@ -9,7 +9,7 @@
 | ------------- | ------------- | ------------- | -------------      |  ------- |
 | `custom model`    |     `arg1`    | 1           | Change the model of the clone?  |  If `model` argument is empty, the model of the boss will be used. | 
 | `weapon mode`    |     `arg2`    | 2           | `0`-The clone will have no weapons<br /> `1`-The clone will be given a weapon, specified in arguments 6-10<br /> `2`-The clone will keep his specific class weapons  |  N/A | 
-| `model`    |     `arg3`    | N/A           | Path to the custom model  |  Will only work when `custom model` argument is 1. If this argument is omitted, the clone will use the boss model. | 
+| `model`    |     `arg3`    | ""           | Path to the custom model  |  Will only work when `custom model` argument is 1. If this argument is omitted, the clone will use the boss model. | 
 | `class`    |     `arg4`    | 4           | Player class number  |  N/A |
 | `ratio`    |     `arg5`    | 0.0          | Ratio, see Note  |  `2.0` - 5 alive, 20 dead = 10 minions (5×2=10)<br /> `1.0` - 10 alive, 20 dead = 10 minions (10×1=10)<br /> `0.5` - 10 alive, 20 dead = 5 minions (10×0.5=5)<br /> `0.3` - 20 alive, 5 dead = 5 minions (20×0.3=6, but can only spawn 5)<br /> `0.0` - Respawns all the dead as minions, no matter how many players are alive |
 | `classname`    |     `arg6`    | "tf_weapon_bottle"          | Weapon classname  | N/A |
@@ -54,7 +54,7 @@
 
 | Argument name    | Old name | Default value | Description | Note | 
 | ------------- | ------------- | ------------- | -------------      |  ------- |
-| `model`    |     `arg1`    | N/A          | Model of the physics prop  |  N/A | 
+| `model`    |     `arg1`    | ""          | Model of the physics prop  |  N/A | 
 | `duration`    |     `arg2`    | 0.0          | Life duration of the prop  |  N/A | 
 | `remove ragdolls`    |     `arg3`    | 0          | Remove player ragdoll?  |  N/A | 
 
