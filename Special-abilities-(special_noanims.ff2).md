@@ -1,5 +1,7 @@
 # Special abilities
 
+**Note:** All abilities listed need to have the `slot` argument when named arguments are used, even If it is not significant for the ability.
+
 ## special_noanims
 
 * `special_noanims` - Disable animations of Boss's model
