@@ -1,5 +1,4 @@
 # Default Abilities
-______________________________
 
 ## Rages
 
