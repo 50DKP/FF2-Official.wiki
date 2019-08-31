@@ -71,9 +71,26 @@ This will give the hale a wrench with +200% damage bonus and +2 capture points.
 
 Boss Abilities
 ======
-By default, Team Fortress 2 allows up to a maximum of 16 abilities, so go wild and make your boss as overpowered as possible. 
+By default, Freak Fortress 2 allows up to a maximum of ~~16~~ 32 abilities, so go wild and make your boss as overpowered as possible. 
 
 Abilities are activated through sub-plugins. FF2 has several [[core subplugins]] that are included in the default download. 
+
+```
+Argument 0 - Ability Slot
+	-2 - Invalid slot(will be internally used by FF2 for detecting missing "arg0" argument). Don't use!
+	-1 - When Boss loses a life (if he has over 1)
+	0 - Rage
+	1 - Used by charging brave Jump. Fired every 0.2s
+	2 - Demopan's charge of targe, projectiles etc
+	3 - Weighdown
+	4 - Killed player (not used for sounds)
+	5 - Boss killed (not used for sounds)
+	6 - Boss backstabbed (not used for sounds)
+        7 - Boss market gardened (not used for sounds)
+	8..9 - Not used.
+
+Note: Slots 8-9 not implemented. They are NOT called every 0.2s now. Implementation coming soon. Info applies for FF2 1.11.0
+```
 
 ```
 "ability1"
