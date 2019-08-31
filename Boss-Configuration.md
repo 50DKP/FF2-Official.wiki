@@ -4,17 +4,24 @@ There are several variables to consider when making a custom boss for Freak Fort
 The required variables are: 
 * `name`
 * `class`
-	* 1. Scout
-	* 2. Sniper
-	* 3. Soldier
-	* 4. Demoman
-	* 5. Medic
-	* 6. Heavy
-	* 7. Pyro
-	* 8. Spy
-	* 9. Engineer
+
+| Class    | Number | 
+| ------------- | ------------- | 
+| Scout    |     `1`    | 
+| Sniper|     `2`    | 
+| Soldier|     `3`    | 
+| Demoman|     `4`    | 
+| Medic|     `5`    | 
+| Heavy|     `6`    | 
+| Pyro|     `7`    | 
+| Spy|     `8`    | 
+| Engineer|     `9    | 
+
+**Note:** From Freak Fortress 1.11.0 onward you can now just type the name of the class! No more confusing numbers.
+
 * `model`
 * `ragedist`
+**Note:** From Freak Fortress 1.11.0 the rage distance can use a formula.
 * `description_en`
 
 The optional variables are: 
