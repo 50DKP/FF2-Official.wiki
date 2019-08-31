@@ -6,16 +6,16 @@
 
 | Argument name    | Old name | Default value | Description | Note | 
 | ------------- | ------------- | ------------- | -------------      |  ------- |
-| `classname`    |     `arg1`    | N/A           | The type(classname) of projectile to replace |  N/A | 
-| `model`    |     `arg2`    | N/A           | The model to replace projectile with |  Bad/Missing model might crash the server | 
+| `classname`    |     `arg1`    | ""           | The type(classname) of projectile to replace |  N/A | 
+| `model`    |     `arg2`    | ""           | The model to replace projectile with |  Bad/Missing model might crash the server | 
 
 * `spawn_many_objects_on_kill` and `spawn_many_objects_on_death`
 
 | Argument name    | Old name | Default value | Description | Note | 
 | ------------- | ------------- | ------------- | -------------      |  ------- |
-| `classname`    |     `arg1`    | N/A           | The type(classname) of object to spawn |  N/A | 
-| `model`    |     `arg2`    | N/A           | Model to use for the object | Bad/Missing model might crash the server | 
-| `skin`    |     `arg3`    | N/A           | Skin of the model |  N/A | 
+| `classname`    |     `arg1`    | ""           | The type(classname) of object to spawn |  N/A | 
+| `model`    |     `arg2`    | ""           | Model to use for the object | Bad/Missing model might crash the server | 
+| `skin`    |     `arg3`    | ""           | Skin of the model |  N/A | 
 | `amount`    |     `arg4`    | 14           | Number of objects to spawn |  N/A | 
 | `distance`    |     `arg5`    | 30           | Objects' average distance away from the player |  N/A | 
 
