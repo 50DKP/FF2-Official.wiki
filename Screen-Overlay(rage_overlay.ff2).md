@@ -1,6 +1,6 @@
-============================
-"rage_overlay"
-============================
+
+## rage_overlay
+
 * `rage_overlay` - Temporarily block players' screens with an overlay
 	* 1. Path to overlay ("root" is /tf/materials/)
 	* 2. Duration (def. 6)
