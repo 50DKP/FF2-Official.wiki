@@ -3,8 +3,7 @@ ______________________________
 
 ## Rages
 
-**Note:** All these abilities have implicit `slot` argument, which is 0 by default. If another slot will be used,
-override it by adding `"slot"    "X"`, where `X` is the slot number
+Note: All abilities listed need to have the "slot" argument when named arguments are used, even If it is not significant for the ability.
 
 
 * `rage_uber` - Uber
