@@ -1,21 +1,6 @@
 
 ***FF2 1st Set Abilities***
-```
-Argument 0 - Ability Slot
-	-2 - Invalid slot(will be internally used by FF2 for detecting missing "arg0" argument). Don't use!
-	-1 - When Boss loses a life (if he has over 1)
-	0 - Rage
-	1 - Used by charging brave Jump. Fired every 0.2s
-	2 - Demopan's charge of targe, projectiles etc
-	3 - Weighdown
-	4 - Killed player (not used for sounds)
-	5 - Boss killed (not used for sounds)
-	6 - Boss backstabbed (not used for sounds)
-        7 - Boss market gardened (not used for sounds)
-	8..9 - Not used.
 
-Note: Slots 8-9 not implemented. They are NOT called every 0.2s now. Implementation coming soon. Info applies for FF2 1.11.0
-```
 ***Rages***
 * `rage_cloneattack` - Seeldier's attack of the clones
 	* 1. Clones looks like a boss
