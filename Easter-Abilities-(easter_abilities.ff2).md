@@ -15,7 +15,7 @@
 | ------------- | ------------- | ------------- | -------------      |  ------- |
 | `classname`    |     `arg1`    | ""           | The type(classname) of object to spawn |  N/A | 
 | `model`    |     `arg2`    | ""           | Model to use for the object | Bad/Missing model might crash the server | 
-| `skin`    |     `arg3`    | ""           | Skin of the model |  N/A | 
+| `skin`    |     `arg3`    | 3           | Skin of the model |  N/A | 
 | `amount`    |     `arg4`    | 14           | Number of objects to spawn |  N/A | 
 | `distance`    |     `arg5`    | 30           | Objects' average distance away from the player |  N/A | 
 
