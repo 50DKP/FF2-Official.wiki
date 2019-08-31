@@ -33,7 +33,7 @@ There are some significant differences between these 2 examples-take a close loo
 	"weapon slot"		"0"
 	"ammo"			"6" //weapon ammo should be used for this type of weapon
 	"force switch"		"1"
-	"plugin_name"	"special_noanims"
+	"plugin_name"	        "special_noanims"
 }
 ```
 This gives the boss a Big Kill with 6 ammo and the `arg3` attributes when rage is used. 
@@ -49,7 +49,7 @@ This gives the boss a Big Kill with 6 ammo and the `arg3` attributes when rage i
 	"ammo"			"1"
 	"force switch"		"1"
 	"clip"			"50" //weapon clip should be used for this type of weapon
-	"plugin_name"	"special_noanims"
+	"plugin_name"	        "special_noanims"
 }
 ```
 This gives the hale a Minigun with 50 clip and the `arg3` attributes when rage is used. 
