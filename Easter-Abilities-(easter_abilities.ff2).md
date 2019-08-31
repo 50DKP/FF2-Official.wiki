@@ -1,5 +1,7 @@
 # Easter Abilities
 
+Note: All abilities listed need to have the "slot" argument when named arguments are used, even If it is not significant for the ability.
+
 ## Abilities
 
 * `model_projectile_replace`
