@@ -15,7 +15,7 @@ The required variables are:
 | Heavy|     `6`    | 
 | Pyro|     `7`    | 
 | Spy|     `8`    | 
-| Engineer|     `9    | 
+| Engineer|     `9`    | 
 
 **Note:** From Freak Fortress 1.11.0 onward you can now just type the name of the class! No more confusing numbers.
 
