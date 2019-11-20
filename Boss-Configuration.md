@@ -7,7 +7,7 @@ The required variables are:
 
 | Class    | Number | 
 | ------------- | ------------- | 
-| Scout    |     `1`    | 
+| > scout    |     `1`    | 
 | Sniper|     `2`    | 
 | Soldier|     `3`    | 
 | Demoman|     `4`    | 
