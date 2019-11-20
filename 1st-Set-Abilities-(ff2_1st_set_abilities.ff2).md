@@ -59,6 +59,7 @@
 | `remove ragdolls`    |     `arg3`    | 0          | Remove player ragdoll?  |  N/A | 
 
 * `special_cbs_multimelee` - Brutal Sniper's multiple melee
+
 **Note:** This ability is boss specific<br />
 
 **No arguments**
