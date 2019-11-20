@@ -73,7 +73,7 @@ Abilities are activated through sub-plugins. FF2 has several [[core subplugins]]
 
 ### Slot system
 ```
-Argument 0 - Ability Slot
+	<Slot> - <Description>
 	-2 - Invalid slot(will be internally used by FF2 for detecting missing "arg0" argument). Don't use!
 	-1 - When Boss loses a life (if he has over 1)
 	0 - Rage
