@@ -47,7 +47,7 @@
 | `slot`    |     `arg0`    |       0     | Slot of the ability | Value must be 1 | 
 | `charge time`    |     `arg1`    |       1.5    | Time, needed for charging up the ability | N/A | 
 | `cooldown`    |     `arg2`    |       5.0    | Cooldown after teleporting | N/A | 
-| `particle`    |     `arg3`    |       ""    | Particle effect which will be shown. Can be omitted if no particles are wanted | N/A | 
+| `particle`    |     `arg3`    |       ""    | Particle effect which will be shown. Can be omitted if no particle effect is wanted | N/A | 
 
 * `charge_weightdown` - Weighdown
 
