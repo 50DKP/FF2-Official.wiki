@@ -90,7 +90,7 @@ Abilities are activated through sub-plugins. FF2 has several [[core subplugins]]
  	11..2^31−1 - Available for general use
 
 
-Note: Slots 8-10 inclusive not implemented. They are reserved for future use. You should not use negative slots at all. They are ugly anyway. Only useful negative slot is -1.
+Note: Slots 8-10 inclusive not implemented. They are reserved for future use. You should not use negative slots at all. They are ugly anyway. The only useful negative slot is -1.
 ```
 
 ```
