@@ -84,7 +84,9 @@ Argument 0 - Ability Slot
 	5 - Boss killed (not used for sounds)
 	6 - Boss backstabbed (not used for sounds)
         7 - Boss market gardened (not used for sounds)
-	8..9 - Not used.
+	8..10 - Reserved.
+ 	11..2147483648 - Available for general use
+
 
 Note: Slots 8-9 not implemented. They are NOT called every 0.2s now. Implementation coming soon. Info applies for FF2 1.11.0
 ```
