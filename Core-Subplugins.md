@@ -7,7 +7,7 @@ These subplugins are:
 * [[Default Abilities (default_abilities.ff2)]]
 * [[Easter Abilities (easter_abilities.ff2)]]
 * [[1st Set Abilities (ff2_1st_set_abilities.ff2)]]
-* [[rage_overlay.ff2]]
+* [[Screen Overlay(rage_overlay.ff2)]]
 * [[special_noanims.ff2]]
 
 These subplugins provide the abilities for all of the default bosses that are included in FF2.
