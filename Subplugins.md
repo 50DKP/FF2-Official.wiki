@@ -121,7 +121,7 @@ public Action:FF2_OnAbility2(boss, const String:plugin_name[], const String:abil
 	}
 	else if(!StrContains(ability_name, "rage_friendlyfire"))
 	{
-			SetConVarBool(FindConvar("mp_friendlyfire"), true);
+		SetConVarBool(FindConvar("mp_friendlyfire"), true);
 		CreateTimer(FF2_GetAbilityArgumentFloat(boss, this_plugin_name, ability_name, 1, 5.0), Timer_StopFriendlyFire);
 	}
 	else if(!StrContains(ability_name, "rage_stun"))
