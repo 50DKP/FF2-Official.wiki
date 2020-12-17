@@ -48,7 +48,7 @@ Rage_Cloneattack(const String:ability_name[], boss)
 	//do something
 }
 ```
-**Important:** You SHOULD consider using `StrContains `rather than `strcmp `to allow multiple usages of the same ability in one config when AMS/Ability Manager is in use. Refer to the examples below for correct usage.
+**Important:** You SHOULD consider using `StrContains` rather than `strcmp` to allow multiple usages of the same ability in one config when AMS/Ability Manager is in use. Refer to the examples below for correct usage.
 
 
 Example
