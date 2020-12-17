@@ -4,9 +4,7 @@ Installation
 Requirements:
 * [MetaMod:Source](http://www.metamodsource.net/downloads.php?branch=stable) 
 * [SourceMod](http://www.sourcemod.net/downloads.php)
-* SDK Hooks
 * [TF2 Items](https://forums.alliedmods.net/showthread.php?t=115100)
-* ClientPrefs
 
 Optional:
 * [Updater](forums.alliedmods.net/showthread.php?t=169095)
