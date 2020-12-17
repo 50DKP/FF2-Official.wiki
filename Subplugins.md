@@ -23,17 +23,17 @@ int slot=FF2_GetAbilityArgument(boss, this_plugin_name, ability_name, 0);
 ```
 or
 ```
-int slot=FF2_GetArg(boss, this_plugin_name, ability_name, "slot");
+int slot=FF2_GetArgI(boss, this_plugin_name, ability_name, "slot");
 ```
 But we don't really need to care about the slot number, what really matters is the ability that is being called. 
 
 ```sourcepawn
 ....
-if(!strcmp(ability_name, "rage_uber"))
+if(!StrContains(ability_name, "rage_uber"))
 {
 	Rage_Uber(ability_name, boss, slot);
 }
-else if(!strcmp(ability_name, "rage_cloneattack"))
+else if(!StrContains(ability_name, "rage_cloneattack"))
 {
 	Rage_Cloneattack(ability_name, boss);
 }
@@ -48,6 +48,7 @@ Rage_Cloneattack(const String:ability_name[], boss)
 	//do something
 }
 ```
+**Important:** You SHOULD consider using _StrContains_ rather than _strcmp_ to allow multiple usages of the same ability in one config when AMS/Ability Manager is in use.
 
 
 Example
@@ -109,7 +110,7 @@ public Action:FF2_OnAbility2(boss, const String:plugin_name[], const String:abil
 		}
 	}
 
-	if(!strcmp(ability_name, "rage_speed"))
+	if(!StrContains(ability_name, "rage_speed"))
 	{
 		new client=GetClientOfUserId(FF2_GetBossUserId(boss));
 		
@@ -118,12 +119,12 @@ public Action:FF2_OnAbility2(boss, const String:plugin_name[], const String:abil
 		TF2_AddCondition(client, TFCond_HalloweenSpeedBoost, FF2_GetAbilityArgumentFloat(boss, this_plugin_name, ability_name, 1, 5.0));
 		CreateTimer(FF2_GetAbilityArgumentFloat(boss, this_plugin_name, ability_name, 1, 5.0), Timer_StopSpeed, boss);
 	}
-	else if(!strcmp(ability_name, "rage_friendlyfire"))
+	else if(!StrContains(ability_name, "rage_friendlyfire"))
 	{
 			SetConVarBool(FindConvar("mp_friendlyfire"), true);
 		CreateTimer(FF2_GetAbilityArgumentFloat(boss, this_plugin_name, ability_name, 1, 5.0), Timer_StopFriendlyFire);
 	}
-	else if(!strcmp(ability_name, "rage_stun"))
+	else if(!StrContains(ability_name, "rage_stun"))
 	{
 		Rage_Stun(ability_name, boss);
 	}
@@ -176,7 +177,7 @@ This is one way for plugins to interact.
 
 Let's say you want to use a different version of 'rage_cloneattack' if the boss has 'rage_stun' in its abilities:
 ```sourcepawn
-	if(!strcmp(ability_name, "rage_cloneattack"))
+	if(!StrContains(ability_name, "rage_cloneattack"))
 	{
 		if(FF2_HasAbility(boss, "default_abilities", "rage_stun"))
 		{
@@ -270,7 +271,7 @@ For string values, use Call_PushString(stringname) instead of Call_PushCell(valu
 
 Now, it'll use Rage_Stun if it's able to find it, otherwise, it won't use it. This will allow backwards compatibility with older versions of subplugins.
 ```sourcepawn
-	if(!strcmp(ability_name, "rage_cloneattack"))
+	if(!StrContains(ability_name, "rage_cloneattack"))
 	{
 		Rage_Clone(ability_name, boss);
 		Rage_Stun(boss, GetClientOfUserId(FF2_GetBossUserId(boss)), FF2_GetAbilityArgumentFloat(boss, this_plugin_name, ability_name, 1, 5.0), FF2_GetRageDist(boss, this_plugin_name, ability_name));
