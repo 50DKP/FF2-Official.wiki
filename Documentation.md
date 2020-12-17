@@ -3,6 +3,6 @@
 	* [[Easter Abilities (easter_abilities.ff2)]]
 	* [[1st Set Abilities (ff2_1st_set_abilities.ff2)]]
 	* [[Screen Overlay(rage_overlay.ff2)]]
-	* [[special_noanims.ff2]]
+	* [[Special abilities (special_noanims.ff2)]]
 * [[Customizing FF2]]
 	* [[Boss Configuration]]
