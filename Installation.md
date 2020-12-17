@@ -2,8 +2,8 @@ Installation
 ============================
 
 Requirements:
-* [MetaMod:Source 1.10.5](http://www.metamodsource.net/downloads.php?branch=stable) 
-* [SourceMod 1.7.2](http://www.sourcemod.net/downloads.php)
+* [MetaMod:Source](http://www.metamodsource.net/downloads.php?branch=stable) 
+* [SourceMod](http://www.sourcemod.net/downloads.php)
 * SDK Hooks
 * [TF2 Items](https://forums.alliedmods.net/showthread.php?t=115100)
 * ClientPrefs
@@ -11,7 +11,7 @@ Requirements:
 Optional:
 * [Updater](forums.alliedmods.net/showthread.php?t=169095)
 * [SMAC](SMAC.sx)
-* [RTD](https://forums.alliedmods.net/showthread.php?p=666222)
+* [RTD Revamped](https://forums.alliedmods.net/showthread.php?t=278579)
 * [Goomba Stomp](https://forums.alliedmods.net/showthread.php?p=1017585)
 
 Download the latest FF2 from the development git and then compile using SourceMod's compile.exe. 
