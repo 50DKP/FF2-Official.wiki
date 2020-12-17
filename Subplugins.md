@@ -17,9 +17,13 @@ Argument 0 - Ability Slot
 	7..9 - Not used.
 ```
 
-In order to find out the slot number, we can use `FF2_GetAbilityArgument`.
+In order to find out the slot number, we can use `FF2_GetAbilityArgument/FF2_GetArg(I/F/S)`.
 ```
-new slot=FF2_GetAbilityArgument(boss, this_plugin_name, ability_name, 0);
+int slot=FF2_GetAbilityArgument(boss, this_plugin_name, ability_name, 0);
+```
+or
+```
+int slot=FF2_GetArg(boss, this_plugin_name, ability_name, "slot");
 ```
 But we don't really need to care about the slot number, what really matters is the ability that is being called. 
 
