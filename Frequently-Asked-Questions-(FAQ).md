@@ -41,6 +41,7 @@ Most probably you're talking about [FreakFortressBat](https://github.com/Batfoxk
 
 ### I'm trying to use bots with Freak Fortress 2, but they suicide as a boss / suicide in red spawn
 
-Add the following to the _server.cfg_ :   
+Add the following to the _server.cfg_ config:   
 `tf_bot_reevaluate_class_in_spawnroom 0`   
+
 Afterward, change the map
