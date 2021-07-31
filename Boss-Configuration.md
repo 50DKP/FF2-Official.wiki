@@ -18,7 +18,6 @@ The required variables are:
 | `engineer`|     `9`    | 
 
 **Note:** From Freak Fortress 1.11.0 onward you can now just type the name of the class! No more confusing numbers.
-However this feature is still not added, but It will be added soon...
 
 * `model`
 * `ragedist`
